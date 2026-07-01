@@ -1,0 +1,111 @@
+
+ROM used:   6754/16384 (21%)
+            6754/16384 (21%) including unused fragments
+
+            4.9 Average locations per line
+            19.7 Average locations per statement
+
+RAM used:   64/1536 (4%) at main() level
+            90/1536 (6%) worst case
+
+Stack used: 1 worst case (0 in main + 1 for interrupts)
+Stack size: 31
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+   59    34  10  MAIN.c
+    9     0   0  BIOS.h
+  824     0   0  C:\Program Files (x86)\PICC\Devices\18F4520.h
+   88    36  10  lcd8b.c
+  114   116  34  RELOGIO_DATA.c
+  149    69  20  ds1307.c
+  102    74  22  CONTROLE_TEMP.c
+   23    14   4  ACELERADOR_MOTOR.c
+----- -----
+ 1368   343 Total
+
+Page ROM  %  RAM   Vol Diff  Functions:
+---- --- --- ---   --- ----  ----------
+0     38   0    1             @delay_ms1
+0     16   0    1    59  1.2  lcd_cmd
+0     38   0    2   127  1.8  lcd_envia_byte
+0     32   0    3   173  5.0  lcd_pos_xy
+0     70   1    1   290  4.1  lcd_escreve
+0     78   1    1   330  3.1  lcd_ini
+0     78   1    3             @I2C_READ_1
+0     80   1    1             @I2C_WRITE_1
+0    220   2    2   437  2.4  ds1307_init
+0    178   1    8   531  2.7  ds1307_set_date_time
+ Inline         5   410  3.1  ds1307_get_date
+ Inline         4   315  3.0  ds1307_get_time
+0     36   0    3   240  6.0  bin2bcd
+0     38   0    3   160  3.9  bcd2bin
+0   1224   9    1  4637  8.3  RELOGIO_DATA
+0      2   0    0             @const694
+0     32   0    2             @PSTRINGC_647
+0      2   0    0             @const696
+0      2   0    0             @const697
+0      2   0    0             @const698
+0      2   0    0             @const699
+0      2   0    0             @const700
+0     20   0    0             @const701
+0     14   0    0             @const702
+0     40   0    3             @DIV88
+0    170   1    6             @PRINTF_D0_647
+0     30   0    3             @PSTRINGCN_647
+0      2   0    0             @const711
+0      6   0    0             @const712
+0     20   0    0             @const713
+0     20   0    0             @const714
+0    898   7    6  2525  8.8  CONTROLE_TEMP
+0     28   0    0             @const729
+0     54   0    2             @ITOF
+0    242   2   11             @MULFF
+0     18   0    0             @const735
+0     18   0    0             @const736
+0     18   0    0             @const737
+0     22   0    0             @const738
+0    108   1    2             @PRINTF_U_647
+0      2   0    0             @const742
+0      6   0    0             @const743
+0     66   0    5             @DIV1616
+0     30   0    5             @MUL1616
+0    620   5   16             @ADDFF
+0     56   0    4             @SFTOI
+0     18   0    0             @const755
+0     14   0    0             @const756
+0     64   0    5             @FTOSD
+0    142   1   13             @DIV3232
+0    384   3   13             @PRINTF_L32D_647FPFPF
+0    420   3    4   563  4.2  ACELERADOR_MOTOR
+0    346   3   14             @DIVFF
+0      2   0    0             @const774
+0     20   0    0             @const775
+0    182   1    9             @PRINTF_LU_647
+0     10   0    0             @const778
+0     28   0    0   140  3.1  EXT2_ISR
+0    256   2    0   795  4.7  MAIN
+0     44   0    0             @goto11194
+ Inline         0             @cinit1
+
+Program metrics:
+    Functions               16
+    Statements              343
+    Comments                262
+    Volume (V)              17614
+    Difficulty (D)          63.0
+    Effort to implement (E) 1110306
+    Time to implement (T)   17 hours, 8 minutes
+    Est Delivered Bugs (B)  4
+    Cyclomatic Complexity   64
+    Maintainability (MI)    83
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00002     4  0  
+00004-00006     0  4  
+00008-00094   142  0  
+00096-07FFE  6608  26010  
+
+
+

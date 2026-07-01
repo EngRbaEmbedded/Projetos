@@ -1,0 +1,1253 @@
+ (routes 
+  (resolution mm 100000)
+  (parser
+  )
+  (parser
+  )
+  (structure_out
+   (layer TOP (type signal)
+   )
+   (layer I1 (type signal)
+   )
+   (layer I2 (type signal)
+   )
+   (layer I3 (type signal)
+   )
+   (layer I4 (type signal)
+   )
+   (layer I5 (type signal)
+   )
+   (layer I6 (type signal)
+   )
+   (layer I7 (type signal)
+   )
+   (layer I8 (type signal)
+   )
+   (layer I9 (type signal)
+   )
+   (layer I10 (type signal)
+   )
+   (layer I11 (type signal)
+   )
+   (layer I12 (type signal)
+   )
+   (layer I13 (type signal)
+   )
+   (layer I14 (type signal)
+   )
+   (layer BOT (type signal)
+   )
+  )
+  (library_out
+  (padstack $VIA_POWER
+   (shape (circ TOP 127000 0 0))
+   (shape (circ I1 127000 0 0))
+   (shape (circ I2 127000 0 0))
+   (shape (circ I3 127000 0 0))
+   (shape (circ I4 127000 0 0))
+   (shape (circ I5 127000 0 0))
+   (shape (circ I6 127000 0 0))
+   (shape (circ I7 127000 0 0))
+   (shape (circ I8 127000 0 0))
+   (shape (circ I9 127000 0 0))
+   (shape (circ I10 127000 0 0))
+   (shape (circ I11 127000 0 0))
+   (shape (circ I12 127000 0 0))
+   (shape (circ I13 127000 0 0))
+   (shape (circ I14 127000 0 0))
+   (shape (circ BOT 127000 0 0))
+  )
+  (padstack $VIA_SIGNAL
+   (shape (circ TOP 127000 0 0))
+   (shape (circ I1 127000 0 0))
+   (shape (circ I2 127000 0 0))
+   (shape (circ I3 127000 0 0))
+   (shape (circ I4 127000 0 0))
+   (shape (circ I5 127000 0 0))
+   (shape (circ I6 127000 0 0))
+   (shape (circ I7 127000 0 0))
+   (shape (circ I8 127000 0 0))
+   (shape (circ I9 127000 0 0))
+   (shape (circ I10 127000 0 0))
+   (shape (circ I11 127000 0 0))
+   (shape (circ I12 127000 0 0))
+   (shape (circ I13 127000 0 0))
+   (shape (circ I14 127000 0 0))
+   (shape (circ BOT 127000 0 0))
+  )
+  (padstack PS0
+   (shape (circ TOP 762000 0 0))
+   (shape (circ I1 762000 0 0))
+   (shape (circ I2 762000 0 0))
+   (shape (circ I3 762000 0 0))
+   (shape (circ I4 762000 0 0))
+   (shape (circ I5 762000 0 0))
+   (shape (circ I6 762000 0 0))
+   (shape (circ I7 762000 0 0))
+   (shape (circ I8 762000 0 0))
+   (shape (circ I9 762000 0 0))
+   (shape (circ I10 762000 0 0))
+   (shape (circ I11 762000 0 0))
+   (shape (circ I12 762000 0 0))
+   (shape (circ I13 762000 0 0))
+   (shape (circ I14 762000 0 0))
+   (shape (circ BOT 762000 0 0))
+  )
+  )
+  (network_out
+   (Net #00010 
+   (rule
+   )
+   (wire (path TOP 25399  63500 5184000 63500 6459572 254000 6459572
+     254000 6921500 4000500 6921500 4000500 6096000 4400000 6096000
+     4400000 5900000)
+    (connect (terminal wire) (terminal pin RES-0))
+   )
+   (wire (path TOP 25399  1161500 4450000 1161500 4750000)
+    (connect (terminal pin U4-0) (terminal wire))
+   )
+   (wire (path TOP 25399  1161500 4750000 1300000 4750000)
+    (connect (terminal wire) (terminal smd R6-0))
+   )
+   (wire (path TOP 25399  850000 4766000 850000 5000000 600000 5000000)
+    (connect (terminal pin D1-0) (terminal pin D2-1))
+   )
+   (wire (path TOP 25399  600000 5000000 600000 4850000 250000 4850000)
+    (connect (terminal pin D2-1) (terminal smd C2-0))
+   )
+   (wire (path TOP 25399  850000 4766000 1016000 4766000 1016000 4750000
+     1161500 4750000)
+    (connect (terminal pin D1-0) (terminal wire))
+   )
+   (wire (path TOP 25399  4400000 5900000 4654000 5900000)
+    (connect (terminal pin RES-0) (terminal pin RES-1))
+   )
+   (wire (path TOP 25399  63500 5184000 250000 5184000)
+    (connect (terminal wire) (terminal pin D3-0))
+   )
+   (wire (path TOP 25399  250000 4850000 63500 4850000 63500 5184000)
+    (connect (terminal smd C2-0) (terminal wire))
+   )
+   )
+   (Net #00013 
+   (rule
+   )
+   (wire (path TOP 25399  600000 5254000 600000 5850000 860000 5850000)
+    (connect (terminal pin D2-0) (terminal smd R14-0))
+   )
+   )
+   (Net #00024 
+   (rule
+   )
+   (wire (path TOP 25399  2083000 6326600 2083000 5179763 1778000 5179763
+     1778000 4196000 1923500 4196000)
+    (connect (terminal pin CONNICSP-3) (terminal pin U4-26))
+   )
+   (wire (path TOP 25399  1923500 4196000 2159000 4196000 2159000 4064000
+     2667000 4064000 2667000 3746500 3595700 3746500 3595700 3937000
+     3700000 3937000 3700000 4013360)
+    (connect (terminal pin U4-26) (terminal smd R7-1))
+   )
+   )
+   (Net #00025 
+   (rule
+   )
+   (wire (path TOP 25399  4850000 4013360 4850000 4191000 3873500 4191000
+     3873500 4127500 2413000 4127500 2413000 4448000)
+    (connect (terminal smd R27-1) (terminal wire))
+   )
+   (wire (path TOP 25399  2413000 4448000 2476500 4448000 2476500 6413500)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 25399  2476500 6413500 2476500 6540500)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 25399  1923500 4448000 2413000 4448000)
+    (connect (terminal pin U4-27) (terminal wire))
+   )
+   (wire (path TOP 25399  2476500 6540500 2476500 6731000 1956000 6731000
+     1956000 6580600)
+    (connect (terminal wire) (terminal pin CONNICSP-5))
+   )
+   )
+   (Net #00045 
+   (rule
+   )
+   (wire (path TOP 25399  9012000 1150000 9012000 1600000 10450000 1600000)
+    (connect (terminal pin U5-5) (terminal pin R12-0))
+   )
+   (wire (path TOP 25399  10550000 5258000 10033000 5258000 10033000 4318000
+     9398000 4318000 9398000 4762500)
+    (connect (terminal pin V1-0) (terminal wire))
+   )
+   (wire (path TOP 25399  8100000 4650000 8100000 5300000 8650000 5300000)
+    (connect (terminal pin VR1-0) (terminal pin D4-1))
+   )
+   (wire (path TOP 25399  9708000 5050000 9398000 5050000 9398000 5300000
+     8650000 5300000)
+    (connect (terminal pin BR1-3) (terminal pin D4-1))
+   )
+   (wire (path TOP 25399  9708000 5050000 9708000 4762500 9398000 4762500)
+    (connect (terminal pin BR1-3) (terminal wire))
+   )
+   (wire (path TOP 25399  9012000 1150000 9012000 1397000 8826500 1397000
+     8826500 2794000 8890000 2794000 8890000 4762500 9398000 4762500)
+    (connect (terminal pin U5-5) (terminal wire))
+   )
+   (wire (path TOP 25399  10550000 5258000 10795000 5258000 10795000 4350000
+     10500000 4350000)
+    (connect (terminal pin V1-0) (terminal smd C8-1))
+   )
+   )
+   (Net #00046 
+   (rule
+   )
+   (wire (path TOP 25399  9400000 3683000 9334500 3683000 9334500 2650000
+     9050000 2650000)
+    (connect (terminal wire) (terminal smd R31-0))
+   )
+   (wire (path TOP 25399  10750000 2846000 10750000 2603500 10858500 2603500
+     10858500 952500 9715500 952500 9715500 762000 8699500 762000
+     8699500 2837935 8650000 2837935 8650000 3000000)
+    (connect (terminal pin U6-0) (terminal pin D5-1))
+   )
+   (wire (path TOP 25399  10550000 4750000 10223500 4750000 10223500 4254500
+     10731500 4254500 10731500 3683000)
+    (connect (terminal pin V1-1) (terminal wire))
+   )
+   (wire (path TOP 25399  9200000 4542000 9200000 4191000 9400000 4191000
+     9400000 3950000)
+    (connect (terminal pin BR1-2) (terminal smd R32-0))
+   )
+   (wire (path TOP 25399  8650000 3000000 8250000 3000000 8250000 3100000)
+    (connect (terminal pin D5-1) (terminal smd R8-0))
+   )
+   (wire (path TOP 25399  10750000 2846000 10922000 2846000 10922000 3683000
+     10731500 3683000)
+    (connect (terminal pin U6-0) (terminal wire))
+   )
+   (wire (path TOP 25399  10731500 3683000 9400000 3683000)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 25399  9400000 3683000 9400000 3950000)
+    (connect (terminal wire) (terminal smd R32-0))
+   )
+   )
+   (Net #00047 
+   (rule
+   )
+   (wire (path TOP 25399  7860000 6700000 7429500 6700000 7429500 4699000
+     7968650 4699000 7968650 4381500 7620000 4381500 7620000 3238500
+     8826500 3238500 8826500 2846199 8763000 2846199 8763000 1016000
+     9207500 1016000 9207500 1143000)
+    (connect (terminal smd R18-1) (terminal wire))
+   )
+   (wire (path TOP 25399  10795000 2476500 10795000 1143000 9207500 1143000)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 25399  10450000 2108000 10668000 2108000 10668000 1397000
+     9207500 1397000 9207500 1143000)
+    (connect (terminal pin R12-1) (terminal wire))
+   )
+   (wire (path TOP 25399  10750000 3100000 10541000 3100000 10541000 2540000
+     10795000 2540000 10795000 2476500)
+    (connect (terminal pin U6-1) (terminal wire))
+   )
+   (wire (path TOP 25399  9450000 2500000 9842500 2500000 9842500 2476500
+     10795000 2476500)
+    (connect (terminal smd C3-1) (terminal wire))
+   )
+   )
+   (Net #00048 
+   (rule
+   )
+   (wire (path TOP 25399  10750000 3354000 9819958 3354000 9819958 2597225
+     9271000 2597225 9271000 2349500 10731500 2349500 10731500 1250000
+     9450000 1250000)
+    (connect (terminal pin U6-2) (terminal smd R36-0))
+   )
+   )
+   (Net #00049 
+   (rule
+   )
+   (wire (path TOP 25399  7250000 900000 7048500 900000 7048500 750000
+     6550000 750000)
+    (connect (terminal pin Q1-1) (terminal smd R22-1))
+   )
+   )
+   (Net #00050 
+   (rule
+   )
+   (wire (path TOP 25399  8250000 896000 8128000 896000 8128000 571500
+     7738320 571500 7738320 700000)
+    (connect (terminal pin U5-1) (terminal smd C15-0))
+   )
+   (wire (path TOP 25399  7250000 696800 7493000 696800 7493000 700000
+     7738320 700000)
+    (connect (terminal pin Q1-0) (terminal smd C15-0))
+   )
+   )
+   (Net #00051 
+   (rule
+   )
+   (wire (path TOP 25399  8650000 4284000 8650000 4016000)
+    (connect (terminal pin D4-0) (terminal pin D5-0))
+   )
+   )
+   (Net #00052 
+   (rule
+   )
+   (wire (path TOP 25399  8250000 1150000 8250000 1270000 8590000 1270000
+     8590000 2700000)
+    (connect (terminal pin U5-0) (terminal smd R9-0))
+   )
+   )
+   (Net #00053 
+   (rule
+   )
+   (wire (path TOP 25399  9012000 642001 9012000 640000 9450000 640000)
+    (connect (terminal pin U5-3) (terminal smd R36-1))
+   )
+   )
+   (Net #00054 
+   (rule
+   )
+   (wire (path TOP 25399  8250000 3900000 8250000 3390000)
+    (connect (terminal pin VR1-1) (terminal smd R8-1))
+   )
+   )
+   (Net #00055 
+   (rule
+   )
+   (wire (path TOP 25399  9200000 5050000 8890000 5050000 8890000 4826000
+     8382000 4826000 8382000 4191000 7740000 4191000 7740000 4000000)
+    (connect (terminal pin BR1-0) (terminal smd R13-1))
+   )
+   )
+   (Net #00058 
+   (rule
+   )
+   (wire (path TOP 25399  7850000 4550000 7450000 4550000 7450000 4000000)
+    (connect (terminal pin U2-0) (terminal smd R13-0))
+   )
+   )
+   (Net #00064 
+   (rule
+   )
+   (wire (path TOP 25399  8950000 6158000 8050000 6158000 8050000 5663360)
+    (connect (terminal pin C7-0) (terminal smd R11-1))
+   )
+   (wire (path TOP 25399  9466000 6540500 9466000 6158000 8950000 6158000)
+    (connect (terminal wire) (terminal pin C7-0))
+   )
+   (wire (path TOP 25399  7600000 5900000 7600000 5663360 8050000 5663360)
+    (connect (terminal pin U8-0) (terminal smd R11-1))
+   )
+   (wire (path TOP 25399  9466000 6540500 9525000 6540500 9525000 6516000
+     9850000 6516000)
+    (connect (terminal wire) (terminal pin D7-1))
+   )
+   (wire (path TOP 25399  9466000 6700000 9466000 6540500)
+    (connect (terminal pin D6-1) (terminal wire))
+   )
+   )
+   (Net #00066 
+   (rule
+   )
+   (wire (path TOP 25399  8450000 6700000 8150000 6700000)
+    (connect (terminal pin D6-0) (terminal smd R18-0))
+   )
+   )
+   (Net #00078 
+   (rule
+   )
+   (wire (path TOP 25399  4650000 500000 4889500 500000 4889500 392000
+     5250000 392000)
+    (connect (terminal pin U10-0) (terminal pin X1-1))
+   )
+   )
+   (Net #00079 
+   (rule
+   )
+   (wire (path TOP 25399  4650000 754000 4650000 760301 4867912 760301
+     4867912 900000 5250000 900000)
+    (connect (terminal pin U10-1) (terminal pin X1-0))
+   )
+   )
+   (Net #00087 
+   (rule
+   )
+   (wire (path TOP 25399  3466000 3900000 2794000 3900000 2794000 4699000
+     3067640 4699000 3067640 4750000)
+    (connect (terminal pin D8-0) (terminal smd C14-0))
+   )
+   (wire (path TOP 25399  3027000 5400000 3027000 5588000 2900000 5588000
+     2900000 6200000)
+    (connect (terminal pin C16-0) (terminal pin "EX SOURCE"-0))
+   )
+   (wire (path TOP 25399  3067640 4750000 3067640 4889500 3027000 4889500
+     3027000 5400000)
+    (connect (terminal smd C14-0) (terminal pin C16-0))
+   )
+   (wire (path TOP 25399  3027000 5400000 2800000 5400000)
+    (connect (terminal pin C16-0) (terminal wire))
+   )
+   (wire (path TOP 25399  2800000 5400000 2800000 4750000)
+    (connect (terminal wire) (terminal smd C5-0))
+   )
+   )
+   (Net #00092 
+   (rule
+   )
+   (wire (path TOP 25399  250000 6200000 250000 6032500 1333500 6032500
+     1333500 6326600 1575000 6326600)
+    (connect (terminal pin D3-1) (terminal pin CONNICSP-0))
+   )
+   )
+   (Net #00105 
+   (rule
+   )
+   (wire (path TOP 25399  5750000 5950000 5750000 5715000 6343250 5715000
+     6343250 4000500 5237509 4000500 5237509 4127500 4111895 4127500
+     4111895 3619500 2808000 3619500 2808000 3400000)
+    (connect (terminal pin RV1-2) (terminal pin LCD1-2))
+   )
+   )
+   (Net #00106 
+   (rule
+   )
+   (wire (path TOP 25399  5856000 3400000 5856000 3556000 6501035 3556000
+     6501035 3873500 6400001 3873500 6400001 5651500 6400000 5651500
+     6400000 5950000)
+    (connect (terminal pin LCD1-14) (terminal pin RV2-2))
+   )
+   )
+   (Net #00107 
+   (rule
+   )
+   (wire (path TOP 25399  2640000 4750000 2640000 4532129 2610000 4532129
+     2610000 4300000)
+    (connect (terminal smd C5-1) (terminal smd R33-1))
+   )
+   )
+   (Net #00108 
+   (rule
+   )
+   (wire (path TOP 25399  9450000 2200000 9271000 2200000 9271000 2040000
+     9050000 2040000)
+    (connect (terminal smd C3-0) (terminal smd R31-1))
+   )
+   )
+   (Net #00109 
+   (rule
+   )
+   (wire (path TOP 25399  10500000 4050000 10160000 4050000 10160000 4191000
+     10010000 4191000 10010000 3950000)
+    (connect (terminal smd C8-0) (terminal smd R32-1))
+   )
+   )
+   (Net #00110 
+   (rule
+   )
+   (wire (path TOP 25399  5496000 6458000 5496000 5524500 5905500 5524500
+     5905500 4200000 5750000 4200000)
+    (connect (terminal pin RV1-1) (terminal smd R21-0))
+   )
+   )
+   (Net #00111 
+   (rule
+   )
+   (wire (path TOP 25399  6146000 5188000 6146000 4889500 5969000 4889500
+     5969000 4200000 6100000 4200000)
+    (connect (terminal pin RV2-0) (terminal smd R34-0))
+   )
+   )
+   (Net #00112 
+   (rule
+   )
+   (wire (path TOP 25399  3240360 4750000 3254548 4750000 3254548 4550000
+     3299000 4550000)
+    (connect (terminal smd C14-1) (terminal smd R4-1))
+   )
+   )
+   (Net #00113 
+   (rule
+   )
+   (wire (path TOP 25399  7951680 700000 7951680 825500 7990000 825500
+     7990000 1100000)
+    (connect (terminal smd C15-1) (terminal smd R19-1))
+   )
+   )
+   (Net #00115 
+   (rule
+   )
+   (wire (path TOP 25399  6750000 2808000 6750000 3546800 7050000 3546800)
+    (connect (terminal pin LS1-1) (terminal pin Q2-0))
+   )
+   )
+   (Net #00116 
+   (rule
+   )
+   (wire (path TOP 25399  7050000 3750000 6600000 3750000)
+    (connect (terminal pin Q2-1) (terminal smd R35-1))
+   )
+   )
+   (Net A0 
+   (rule
+   )
+   (wire (path TOP 25399  1161500 4196000 825500 4196000 825500 4004000
+     450000 4004000)
+    (connect (terminal pin U4-1) (terminal pin U1-1))
+   )
+   (wire (path TOP 25399  444500 3556000 254000 3556000 254000 4004000
+     450000 4004000)
+    (connect (terminal wire) (terminal pin U1-1))
+   )
+   (wire (path TOP 25399  750000 3413360 750000 3556000 550000 3556000
+     550000 3413360)
+    (connect (terminal smd R3-1) (terminal smd C6-1))
+   )
+   (wire (path TOP 25399  444500 3556000 444500 3413360 550000 3413360)
+    (connect (terminal wire) (terminal smd C6-1))
+   )
+   )
+   (Net A1 
+   (rule
+   )
+   (wire (path TOP 25399  2400000 500000 2400000 825500 2350000 825500
+     2350000 950000)
+    (connect (terminal pin U9-1) (terminal smd R20-1))
+   )
+   (wire (path TOP 25399  2350000 950000 2350000 1150000)
+    (connect (terminal smd R20-1) (terminal smd C10-1))
+   )
+   )
+   (Net A2 
+   (rule
+   )
+   )
+   (Net A3 
+   (rule
+   )
+   (wire (path TOP 25399  889000 1524000 1460500 1524000 1460500 3302000)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 25399  750000 936640 889000 936640 889000 1524000)
+    (connect (terminal smd C9-1) (terminal wire))
+   )
+   (wire (path TOP 25399  1460500 3302000 1460500 3434000 1161500 3434000)
+    (connect (terminal wire) (terminal pin U4-4))
+   )
+   (wire (path TOP 25399  889000 1524000 889000 1563360 750000 1563360)
+    (connect (terminal wire) (terminal smd R23-1))
+   )
+   (wire (path TOP 25399  350000 1054000 508000 1054000 508000 936640
+     750000 936640)
+    (connect (terminal pin "AUX CONN4"-1) (terminal smd C9-1))
+   )
+   )
+   (Net A4 
+   (rule
+   )
+   (wire (path TOP 25399  1161500 3180000 1333500 3180000 1333500 2032000
+     952500 2032000 952500 1968500)
+    (connect (terminal pin U4-5) (terminal wire))
+   )
+   (wire (path TOP 25399  386640 1800000 386640 1968500 952500 1968500)
+    (connect (terminal smd R24-1) (terminal wire))
+   )
+   (wire (path TOP 25399  350000 1308000 508000 1308000 508000 1800000
+     386640 1800000)
+    (connect (terminal pin "AUX CONN4"-2) (terminal smd R24-1))
+   )
+   (wire (path TOP 25399  963360 1800000 952500 1800000 952500 1968500)
+    (connect (terminal smd C11-1) (terminal wire))
+   )
+   )
+   (Net A5 
+   (rule
+   )
+   (wire (path TOP 25399  1161500 2926000 952500 2926000 952500 2984500
+     127000 2984500 127000 1561999)
+    (connect (terminal pin U4-6) (terminal wire))
+   )
+   (wire (path TOP 25399  127000 1561999 127000 513360 200000 513360)
+    (connect (terminal wire) (terminal smd R25-1))
+   )
+   (wire (path TOP 25399  350000 1562000 350000 1561999 127000 1561999)
+    (connect (terminal pin "AUX CONN4"-3) (terminal wire))
+   )
+   (wire (path TOP 25399  400000 513360 400000 513359 200000 513359
+     200000 513360)
+    (connect (terminal smd C12-1) (terminal smd R25-1))
+   )
+   )
+   (Net B0 
+   (rule
+   )
+   (wire (path TOP 25399  1923500 2672000 2667000 2672000 2667000 2603500
+     4699000 2603500 4699000 3906680 4953000 3906680 4953000 3937000
+     6540500 3937000 6540500 4700000 6750000 4700000)
+    (connect (terminal pin U4-20) (terminal smd R15-1))
+   )
+   (wire (path TOP 25399  7088000 4804000 7088000 4700000 6750000 4700000)
+    (connect (terminal pin U2-4) (terminal smd R15-1))
+   )
+   )
+   (Net B1 
+   (rule
+   )
+   (wire (path TOP 25399  1778000 2794000 1778000 2926000 1923500 2926000)
+    (connect (terminal wire) (terminal pin U4-21))
+   )
+   (wire (path TOP 25399  1778000 2794000 2850000 2794000 2850000 2700000)
+    (connect (terminal wire) (terminal smd R1-0))
+   )
+   (wire (path TOP 25399  1778000 2794000 1778000 2540000 2870000 2540000
+     2870000 2096500)
+    (connect (terminal wire) (terminal pin SEL-0))
+   )
+   (wire (path TOP 25399  2870000 1842500 2870000 2096500)
+    (connect (terminal pin SEL-1) (terminal pin SEL-0))
+   )
+   )
+   (Net B2 
+   (rule
+   )
+   (wire (path TOP 25399  5246000 2096500 5246000 2476500 5249999 2476500
+     5249999 2700000 5250000 2700000)
+    (connect (terminal pin OFFSET+-0) (terminal smd R2-0))
+   )
+   (wire (path TOP 25399  5246000 1842500 5246000 2096500)
+    (connect (terminal pin OFFSET+-1) (terminal pin OFFSET+-0))
+   )
+   )
+   (Net B3 
+   (rule
+   )
+   (wire (path TOP 25399  7616000 2096500 7616000 2349500 7556500 2349500
+     7556500 2476500)
+    (connect (terminal pin OFFSET--0) (terminal wire))
+   )
+   (wire (path TOP 25399  7616000 1842500 7616000 2096500)
+    (connect (terminal pin OFFSET--1) (terminal pin OFFSET--0))
+   )
+   (wire (path TOP 25399  7556500 2476500 7747000 2476500 7747000 2700000
+     7600000 2700000)
+    (connect (terminal wire) (terminal smd R5-0))
+   )
+   )
+   (Net B4 
+   (rule
+   )
+   (wire (path TOP 25399  4750000 4700000 4750000 4713360 5300000 4713360)
+    (connect (terminal pin U7-1) (terminal smd R10-1))
+   )
+   (wire (path TOP 25399  4050000 4700000 4750000 4700000)
+    (connect (terminal pin U3-1) (terminal pin U7-1))
+   )
+   )
+   (Net B5 
+   (rule
+   )
+   (wire (path TOP 25399  6731000 6154000 6731000 6667500 4127500 6667500
+     4127500 6159500 4953000 6159500 4953000 5651500 3873500 5651500
+     3873500 6794500 1841500 6794500 1841500 6444075 1968500 6444075)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 25399  1968500 6444075 1968500 5334000 1714500 5334000
+     1714500 3942000 1923500 3942000)
+    (connect (terminal wire) (terminal pin U4-25))
+   )
+   (wire (path TOP 25399  6731000 6154000 6731000 5350000 6850000 5350000)
+    (connect (terminal wire) (terminal smd R17-1))
+   )
+   (wire (path TOP 25399  1968500 6444075 2095500 6444075 2095500 6580600
+     2210000 6580600)
+    (connect (terminal wire) (terminal pin CONNICSP-1))
+   )
+   (wire (path TOP 25399  6838000 6154000 6731000 6154000)
+    (connect (terminal pin U8-4) (terminal wire))
+   )
+   )
+   (Net B7 
+   (rule
+   )
+   (wire (path TOP 25399  4840000 3400000 4840000 3683000 4850000 3683000
+     4850000 3800000)
+    (connect (terminal pin LCD1-10) (terminal smd R27-0))
+   )
+   )
+   (Net C2 
+   (rule
+   )
+   (wire (path TOP 25399  1161500 1402000 1016000 1402000 1016000 1016000
+     1397000 1016000 1397000 635000 1778000 635000 1778000 406680
+     1183750 406680 1183750 190500 1333500 190500 1333500 127000
+     5525730 127000 5525730 1300000 6536640 1300000)
+    (connect (terminal pin U4-12) (terminal smd R16-1))
+   )
+   (wire (path TOP 25399  6550000 950000 6536640 950000 6536640 1300000)
+    (connect (terminal smd R22-0) (terminal smd R16-1))
+   )
+   )
+   (Net C5 
+   (rule
+   )
+   (wire (path TOP 25399  1923500 1402000 3619500 1402000 3619500 2222500
+     4953000 2222500 4953000 3111500 5715000 3111500 5715000 3556000
+     5094000 3556000 5094000 3400000)
+    (connect (terminal pin U4-15) (terminal pin LCD1-11))
+   )
+   )
+   (Net C6 
+   (rule
+   )
+   (wire (path TOP 25399  1923500 1656000 2159000 1656000 2159000 1524000
+     3111500 1524000 3111500 2413000 4762500 2413000 4762500 3238500
+     5348000 3238500 5348000 3400000)
+    (connect (terminal pin U4-16) (terminal pin LCD1-12))
+   )
+   )
+   (Net C7 
+   (rule
+   )
+   (wire (path TOP 25399  1923500 1910000 2286000 1910000 2286000 2476500
+     4860662 2476500 4860662 3175000 5602000 3175000 5602000 3400000)
+    (connect (terminal pin U4-17) (terminal pin LCD1-13))
+   )
+   )
+   (Net E 
+   (rule
+   )
+   (wire (path TOP 25399  3570000 3400000 3570000 3556000 2921000 3556000
+     2921000 3290674 2667000 3290674 2667000 3683000 3700000 3683000
+     3700000 3800000)
+    (connect (terminal pin LCD1-5) (terminal smd R7-0))
+   )
+   )
+   (Net GND 
+   (rule
+   )
+   (wire (path TOP 30480  6858000 1103200 6858000 854516 6330747 854516
+     6330747 63500 254000 63500 254000 127000 190500 127000
+     190500 190500)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 30480  190500 190500 200000 190500)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 30480  2146001 190500 5397500 190500 5397500 1143000)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 30480  450000 4258000 762000 4258000 762000 4300140
+     1397000 4300140 1397000 5461000 1829000 5461000 1829000 6326600)
+    (connect (terminal pin U1-2) (terminal pin CONNICSP-4))
+   )
+   (wire (path TOP 30480  2794000 3048000 2850000 3048000)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 30480  7175500 3937000 7175500 2603500 6540500 2603500
+     6540500 2921000 6413500 2921000)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 30480  750000 3048000 63500 3048000 63500 2032000)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 30480  1714500 2222500 1587500 2222500 1587500 950000
+     2136640 950000)
+    (connect (terminal wire) (terminal smd R20-0))
+   )
+   (wire (path TOP 30480  7302500 3937000 7302500 2913360 7600000 2913360)
+    (connect (terminal wire) (terminal smd R5-1))
+   )
+   (wire (path TOP 30480  63500 2032000 63500 190500 190500 190500)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 30480  5334000 5188000 5334000 5080000 5016500 5080000
+     5016500 4903200 4750000 4903200)
+    (connect (terminal wire) (terminal pin U7-0))
+   )
+   (wire (path TOP 30480  1161500 2672000 1270000 2672000 1270000 3048000
+     750000 3048000)
+    (connect (terminal pin U4-7) (terminal wire))
+   )
+   (wire (path TOP 30480  635000 1350000 750000 1350000)
+    (connect (terminal wire) (terminal smd R23-0))
+   )
+   (wire (path TOP 30480  1650000 300000 1650000 190500 2146001 190500)
+    (connect (terminal smd C13-0) (terminal wire))
+   )
+   (wire (path TOP 30480  3316000 3238500 3316000 3175000 2794000 3175000)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 30480  3111500 4381500 3111500 4300000 2900000 4300000)
+    (connect (terminal wire) (terminal smd R33-0))
+   )
+   (wire (path TOP 30480  1714500 2222500 1714500 2164000 1923500 2164000)
+    (connect (terminal wire) (terminal pin U4-18))
+   )
+   (wire (path TOP 30480  2146000 500000 2136641 500000 2136641 950000
+     2136640 950000)
+    (connect (terminal pin U9-2) (terminal smd R20-0))
+   )
+   (wire (path TOP 30480  7175500 3937000 7175500 4127500 7050000 4127500
+     7050000 3953200)
+    (connect (terminal wire) (terminal pin Q2-2))
+   )
+   (wire (path TOP 30480  2794000 3175000 2794000 3048000)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 30480  2794000 3048000 1714500 3048000 1714500 2222500)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 30480  2794000 3175000 2300000 3175000 2300000 3400000)
+    (connect (terminal wire) (terminal pin LCD1-0))
+   )
+   (wire (path TOP 30480  5334000 6413500 5334000 5188000)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 30480  5250000 2913360 5250000 2921000 6413500 2921000)
+    (connect (terminal smd R2-1) (terminal wire))
+   )
+   (wire (path TOP 30480  7302500 5058000 7302500 3937000)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 30480  2146001 190500 2146001 500000 2146000 500000)
+    (connect (terminal wire) (terminal pin U9-2))
+   )
+   (wire (path TOP 30480  4332000 3400000 4586000 3400000)
+    (connect (terminal pin LCD1-8) (terminal pin LCD1-9))
+   )
+   (wire (path TOP 30480  750000 1150000 635000 1150000 635000 1350000)
+    (connect (terminal smd C9-0) (terminal wire))
+   )
+   (wire (path TOP 30480  200000 300000 400000 300000)
+    (connect (terminal smd R25-0) (terminal smd C12-0))
+   )
+   (wire (path TOP 30480  2136640 950000 2136640 1150000)
+    (connect (terminal smd R20-0) (terminal smd C10-0))
+   )
+   (wire (path TOP 30480  5334000 5188000 5496000 5188000)
+    (connect (terminal wire) (terminal pin RV1-0))
+   )
+   (wire (path TOP 30480  750000 1800000 750000 1714500 635000 1714500
+     635000 1350000)
+    (connect (terminal smd C11-0) (terminal wire))
+   )
+   (wire (path TOP 30480  635000 1350000 600000 1350000 600000 1800000)
+    (connect (terminal wire) (terminal smd R24-0))
+   )
+   (wire (path TOP 30480  2850000 3048000 2850000 2913360)
+    (connect (terminal wire) (terminal smd R1-1))
+   )
+   (wire (path TOP 30480  7175500 3937000 7302500 3937000)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 30480  200000 300000 200000 190500)
+    (connect (terminal smd R25-0) (terminal wire))
+   )
+   (wire (path TOP 30480  6858000 1103200 6794500 1103200)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 30480  6413500 2921000 6413500 3400000 6110000 3400000)
+    (connect (terminal wire) (terminal pin LCD1-15))
+   )
+   (wire (path TOP 30480  750000 3200000 750000 3048000)
+    (connect (terminal smd R3-0) (terminal wire))
+   )
+   (wire (path TOP 30480  3810000 5207000 3281000 5207000 3281000 5400000)
+    (connect (terminal wire) (terminal pin C16-1))
+   )
+   (wire (path TOP 30480  190500 3365500 190500 3302000 550000 3302000)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 30480  3281000 5400000 3281000 5715000 3367360 5715000
+     3367360 5842000 3408000 5842000 3408000 6200000)
+    (connect (terminal pin C16-1) (terminal pin "EX SOURCE"-1))
+   )
+   (wire (path TOP 30480  6838000 6408000 6838000 6286500 6985000 6286500
+     6985000 5250000 6731000 5250000 6731000 5270500 6604000 5270500
+     6604000 6458000 6146000 6458000)
+    (connect (terminal pin U8-3) (terminal pin RV2-1))
+   )
+   (wire (path TOP 30480  3810000 5080000 3810000 4381500 3111500 4381500)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 30480  7600000 2913360 8445500 2913360 8445500 1460500
+     7700000 1460500 7700000 1100000)
+    (connect (terminal smd R5-1) (terminal smd R19-0))
+   )
+   (wire (path TOP 30480  8950000 5650000 8382000 5650000 8382000 5450000
+     8050000 5450000)
+    (connect (terminal pin C7-1) (terminal smd R11-0))
+   )
+   (wire (path TOP 30480  9708000 4542000 9906000 4542000 9906000 5270500
+     9850000 5270500 9850000 5500000)
+    (connect (terminal pin BR1-1) (terminal pin D7-0))
+   )
+   (wire (path TOP 30480  8950000 5650000 9588500 5650000 9588500 5500000
+     9850000 5500000)
+    (connect (terminal pin C7-1) (terminal pin D7-0))
+   )
+   (wire (path TOP 30480  5334000 6413500 5198274 6413500 5198274 6408000
+     4654000 6408000)
+    (connect (terminal wire) (terminal pin RES-3))
+   )
+   (wire (path TOP 30480  5334000 6604000 5842000 6604000 5842000 6458000
+     6146000 6458000)
+    (connect (terminal wire) (terminal pin RV2-1))
+   )
+   (wire (path TOP 30480  7850000 4804000 7683500 4804000 7683500 5461000)
+    (connect (terminal pin U2-1) (terminal wire))
+   )
+   (wire (path TOP 30480  450000 4258000 190500 4258000 190500 3365500)
+    (connect (terminal pin U1-2) (terminal wire))
+   )
+   (wire (path TOP 30480  3810000 5207000 4050000 5207000 4050000 4903200)
+    (connect (terminal wire) (terminal pin U3-0))
+   )
+   (wire (path TOP 30480  4650000 1262000 4889500 1262000 4889500 1143000
+     5397500 1143000)
+    (connect (terminal pin U10-3) (terminal wire))
+   )
+   (wire (path TOP 30480  450000 4258000 450000 4550000 250000 4550000)
+    (connect (terminal pin U1-2) (terminal smd C2-1))
+   )
+   (wire (path TOP 30480  1161500 2672000 1161500 2540000 950000 2540000)
+    (connect (terminal pin U4-7) (terminal wire))
+   )
+   (wire (path TOP 30480  7493000 6154000 7493000 6540500 8001000 6540500
+     8001000 6858000 7302500 6858000 7302500 6286500)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 30480  3111500 4381500 3111500 4550000 3009000 4550000)
+    (connect (terminal wire) (terminal smd R4-0))
+   )
+   (wire (path TOP 30480  6794500 1103200 6794500 1300000 6750000 1300000)
+    (connect (terminal wire) (terminal smd R16-0))
+   )
+   (wire (path TOP 30480  8050000 5450000 8050000 5461000 7683500 5461000)
+    (connect (terminal smd R11-0) (terminal wire))
+   )
+   (wire (path TOP 30480  7250000 1103200 7556500 1103200 7556500 1100000
+     7700000 1100000)
+    (connect (terminal pin Q1-2) (terminal smd R19-0))
+   )
+   (wire (path TOP 30480  7302500 5058000 7302500 6286500)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 30480  4050000 4903200 4750000 4903200)
+    (connect (terminal pin U3-0) (terminal pin U7-0))
+   )
+   (wire (path TOP 30480  3316000 3238500 3824000 3238500)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 30480  7250000 1103200 6858000 1103200)
+    (connect (terminal pin Q1-2) (terminal wire))
+   )
+   (wire (path TOP 30480  1650000 300000 1650000 300001 1300000 300001
+     1300000 300000)
+    (connect (terminal smd C13-0) (terminal smd R28-0))
+   )
+   (wire (path TOP 30480  6838000 6408000 7071654 6408000 7071654 6286500
+     7302500 6286500)
+    (connect (terminal pin U8-3) (terminal wire))
+   )
+   (wire (path TOP 30480  4332000 3400000 4078000 3400000)
+    (connect (terminal pin LCD1-8) (terminal pin LCD1-7))
+   )
+   (wire (path TOP 30480  4400000 6408000 4654000 6408000)
+    (connect (terminal pin RES-2) (terminal pin RES-3))
+   )
+   (wire (path TOP 30480  7088000 5058000 7302500 5058000)
+    (connect (terminal pin U2-3) (terminal wire))
+   )
+   (wire (path TOP 30480  3810000 5080000 3810000 5207000)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 30480  3824000 3400000 4078000 3400000)
+    (connect (terminal pin LCD1-6) (terminal pin LCD1-7))
+   )
+   (wire (path TOP 30480  3824000 3238500 3824000 3400000)
+    (connect (terminal wire) (terminal pin LCD1-6))
+   )
+   (wire (path TOP 30480  3316000 3400000 3316000 3238500)
+    (connect (terminal pin LCD1-4) (terminal wire))
+   )
+   (wire (path TOP 30480  950000 2700000 950000 2540000)
+    (connect (terminal smd C1-0) (terminal wire))
+   )
+   (wire (path TOP 30480  950000 2400000 950000 2540000)
+    (connect (terminal smd C4-0) (terminal wire))
+   )
+   (wire (path TOP 30480  7493000 6154000 7600000 6154000)
+    (connect (terminal wire) (terminal pin U8-1))
+   )
+   (wire (path TOP 30480  7683500 5461000 7493000 5461000 7493000 6154000)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 30480  5397500 1143000 5397500 1460500 6750000 1460500
+     6750000 1300000)
+    (connect (terminal wire) (terminal smd R16-0))
+   )
+   (wire (path TOP 30480  5334000 6604000 5334000 6413500)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 30480  750000 3302000 698500 3302000)
+    (connect (terminal wire) (terminal wire))
+    (attr bus)
+   )
+   (wire (path TOP 30480  698500 3302000 550000 3302000)
+    (connect (terminal wire) (terminal wire))
+    (attr bus)
+   )
+   (wire (path TOP 30480  550000 3302000 550000 3200000)
+    (connect (terminal wire) (terminal smd C6-0))
+    (attr bus)
+   )
+   (wire (path TOP 30480  750000 3200000 750000 3302000)
+    (connect (terminal smd R3-0) (terminal wire))
+    (attr bus)
+   )
+   )
+   (Net OSC1 
+   (rule
+   )
+   (wire (path TOP 25399  860000 2292000 1161500 2292000 1161500 2418000)
+    (connect (terminal wire) (terminal pin U4-8))
+   )
+   (wire (path TOP 25399  860000 2292000 450000 2292000)
+    (connect (terminal wire) (terminal pin X2-0))
+   )
+   (wire (path TOP 25399  860000 2400000 860000 2292000)
+    (connect (terminal smd C4-1) (terminal wire))
+   )
+   )
+   (Net OSC2 
+   (rule
+   )
+   (wire (path TOP 25399  1161500 2164000 1016000 2164000 1016000 2095500
+     254000 2095500 254000 2476500 450000 2476500 450000 2800000)
+    (connect (terminal pin U4-9) (terminal pin X2-1))
+   )
+   (wire (path TOP 25399  450000 2800000 635000 2800000 635000 2700000
+     860000 2700000)
+    (connect (terminal pin X2-1) (terminal smd C1-1))
+   )
+   )
+   (Net RC1 
+   (rule
+   )
+   (wire (path TOP 25399  952500 1651000 863030 1651000 863030 1905000
+     190500 1905000 190500 800000 350000 800000)
+    (connect (terminal wire) (terminal pin "AUX CONN4"-0))
+   )
+   (wire (path TOP 25399  952500 1651000 952500 952500 1300000 952500
+     1300000 750000)
+    (connect (terminal wire) (terminal smd R26-0))
+   )
+   (wire (path TOP 25399  1161500 1656000 1161500 1651000 952500 1651000)
+    (connect (terminal pin U4-11) (terminal wire))
+   )
+   (wire (path TOP 25399  1650000 513360 1650000 513361 1460500 513361
+     1460500 513360 1300000 513360)
+    (connect (terminal smd C13-1) (terminal smd R28-1))
+   )
+   (wire (path TOP 25399  1300000 750000 1300000 513360)
+    (connect (terminal smd R26-0) (terminal smd R28-1))
+   )
+   )
+   (Net RS 
+   (rule
+   )
+   (wire (path TOP 25399  1161500 1910000 1397000 1910000 1397000 3302000
+     1016000 3302000 1016000 3556000 2413000 3556000 2413000 3238500
+     2984500 3238500 2984500 3400000 3062000 3400000)
+    (connect (terminal pin U4-10) (terminal pin LCD1-3))
+   )
+   )
+   (Net SCL 
+   (rule
+   )
+   (wire (path TOP 25399  3888000 1008000 3888000 889000 4000500 889000
+     4000500 381000 3323594 381000 3323594 762000 2032000 762000
+     2032000 889000 1524000 889000 1524000 1148000 1161500 1148000)
+    (connect (terminal pin U10-5) (terminal pin U4-13))
+   )
+   (wire (path TOP 25399  3888000 1008000 4162320 1008000 4162320 1750000)
+    (connect (terminal pin U10-5) (terminal smd R29-0))
+   )
+   )
+   (Net SDA 
+   (rule
+   )
+   (wire (path TOP 25399  3888000 1262000 3683000 1262000 3683000 1333500
+     2032000 1333500 2032000 1148000 1923500 1148000)
+    (connect (terminal pin U10-4) (terminal pin U4-14))
+   )
+   (wire (path TOP 25399  3888000 1262000 3888000 1524000 4064000 1524000
+     4064000 1950000 4162320 1950000)
+    (connect (terminal pin U10-4) (terminal smd R30-0))
+   )
+   )
+   (Net VCC/VDD 
+   (rule
+   )
+   (wire (path TOP 30480  3888000 500000 3556000 500000 3556000 1270000
+     1778000 1270000 1778000 2032000 2095500 2032000 2095500 2418000
+     1923500 2418000)
+    (connect (terminal pin U10-7) (terminal pin U4-19))
+   )
+   )
+   (Net VCCTRAT 
+   (rule
+   )
+   (wire (path TOP 25399  1702000 6580600 1702000 6858000 3746500 6858000
+     3746500 5588000 3873500 5588000 3873500 4496800 4050000 4496800)
+    (connect (terminal pin CONNICSP-2) (terminal pin U3-2))
+   )
+   (wire (path TOP 25399  7239000 1587500 7239000 4381500)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 25399  7239000 1587500 7175500 1587500 7175500 2300000
+     6750000 2300000)
+    (connect (terminal wire) (terminal pin LS1-0))
+   )
+   (wire (path TOP 25399  2654000 500000 3175000 500000 3175000 317500
+     4254500 317500 4254500 1587500)
+    (connect (terminal pin U9-0) (terminal wire))
+   )
+   (wire (path TOP 25399  4254500 1587500 4375680 1587500)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 25399  6850000 5016500 6540500 5016500 6540500 6159500
+     5588000 6159500 5588000 5588000 6286500 5588000 6286500 4381500)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 25399  2654000 500000 2654000 317500 1905000 317500
+     1905000 750000 1513360 750000)
+    (connect (terminal pin U9-0) (terminal smd R26-1))
+   )
+   (wire (path TOP 25399  2450000 3900000 2222500 3900000 2222500 3810000
+     1587500 3810000 1587500 4064000 1513360 4064000)
+    (connect (terminal pin D8-1) (terminal wire))
+   )
+   (wire (path TOP 25399  3378000 2096500 4254500 2096500 4254500 1587500)
+    (connect (terminal pin SEL-2) (terminal wire))
+   )
+   (wire (path TOP 25399  1513360 4750000 1513360 5334000 1587500 5334000
+     1587500 5850000)
+    (connect (terminal smd R6-1) (terminal wire))
+   )
+   (wire (path TOP 25399  2450000 3900000 2450000 3746500 2554000 3746500
+     2554000 3400000)
+    (connect (terminal pin D8-1) (terminal pin LCD1-1))
+   )
+   (wire (path TOP 25399  5588000 4381500 5300000 4381500 5300000 4500000)
+    (connect (terminal wire) (terminal smd R10-0))
+   )
+   (wire (path TOP 25399  4750000 4496800 4967915 4496800 4967915 4500000
+     5300000 4500000)
+    (connect (terminal pin U7-2) (terminal smd R10-0))
+   )
+   (wire (path TOP 25399  5750000 4490000 5750000 4381500 5588000 4381500)
+    (connect (terminal smd R21-1) (terminal wire))
+   )
+   (wire (path TOP 25399  5588000 4381500 5588000 4064000 6286500 4064000
+     6286500 4381500)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 25399  1513360 4064000 1513360 4750000)
+    (connect (terminal wire) (terminal smd R6-1))
+   )
+   (wire (path TOP 25399  6850000 5016500 6850000 5150000)
+    (connect (terminal wire) (terminal smd R17-0))
+   )
+   (wire (path TOP 25399  1587500 5850000 1150000 5850000)
+    (connect (terminal wire) (terminal smd R14-1))
+   )
+   (wire (path TOP 25399  4375680 1587500 4375680 1750000)
+    (connect (terminal wire) (terminal smd R29-1))
+   )
+   (wire (path TOP 25399  1513360 4064000 952500 4064000 952500 3750000
+     850000 3750000)
+    (connect (terminal wire) (terminal pin D1-1))
+   )
+   (wire (path TOP 25399  4318000 1016000 4318000 1524000)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 25399  8124000 1842500 8124000 1587500 7239000 1587500)
+    (connect (terminal pin OFFSET--3) (terminal wire))
+   )
+   (wire (path TOP 25399  4318000 1016000 4381500 1016000 4381500 1008000
+     4650000 1008000)
+    (connect (terminal wire) (terminal pin U10-2))
+   )
+   (wire (path TOP 25399  8124000 2096500 8124000 2476500 8128000 2476500
+     8128000 2700000)
+    (connect (terminal pin OFFSET--2) (terminal wire))
+   )
+   (wire (path TOP 25399  4375680 1524000 5754000 1524000 5754000 1587500)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 25399  7239000 4381500 6750000 4381500 6750000 4500000)
+    (connect (terminal wire) (terminal smd R15-0))
+   )
+   (wire (path TOP 25399  6100000 4490000 6100000 4381500 6286500 4381500)
+    (connect (terminal smd R34-1) (terminal wire))
+   )
+   (wire (path TOP 25399  5754000 2096500 6477000 2096500 6477000 2300000
+     6750000 2300000)
+    (connect (terminal pin OFFSET+-2) (terminal pin LS1-0))
+   )
+   (wire (path TOP 25399  4050000 4496800 4750000 4496800)
+    (connect (terminal pin U3-2) (terminal pin U7-2))
+   )
+   (wire (path TOP 25399  1702000 6580600 1702000 5850000 1587500 5850000)
+    (connect (terminal pin CONNICSP-2) (terminal wire))
+   )
+   (wire (path TOP 25399  450000 3750000 850000 3750000)
+    (connect (terminal pin U1-0) (terminal pin D1-1))
+   )
+   (wire (path TOP 25399  5754000 1587500 5754000 1842500)
+    (connect (terminal wire) (terminal pin OFFSET+-3))
+   )
+   (wire (path TOP 25399  5754000 1842500 5754000 2096500)
+    (connect (terminal pin OFFSET+-3) (terminal pin OFFSET+-2))
+   )
+   (wire (path TOP 25399  3378000 1842500 3378000 2096500)
+    (connect (terminal pin SEL-3) (terminal pin SEL-2))
+   )
+   (wire (path TOP 25399  8124000 1842500 8124000 2096500)
+    (connect (terminal pin OFFSET--3) (terminal pin OFFSET--2))
+   )
+   (wire (path TOP 25399  4375680 1524000 4375680 1587500)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 25399  4375680 1950000 4375680 1750000)
+    (connect (terminal smd R30-1) (terminal smd R29-1))
+   )
+   (wire (path TOP 25399  7239000 4381500 7239000 4953000 6850000 4953000
+     6850000 5016500)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 25399  4318000 1524000 4375680 1524000)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 25399  8300000 2700000 8128000 2700000)
+    (connect (terminal smd R9-1) (terminal wire))
+   )
+   )
+   (Net {NC} 
+   (via PS0 10250000 6500000 (net {NC} )
+    (type protect))
+   (via PS0 750000 6500000 (net {NC} )
+    (type protect))
+   (via PS0 10250000 500000 (net {NC} )
+    (type protect))
+   (via PS0 750000 500000 (net {NC} )
+    (type protect))
+   )
+  )
+ )

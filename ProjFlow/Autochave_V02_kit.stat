@@ -1,0 +1,33 @@
+// SourceBoost Linker Function Resource Usage Dump
+
+#GLOBAL:"global",line = 0,ram = 59.5,rom = 0;
+__div_16_16(unsigned short,unsigned short):"E:\Prg\compiler.trunk\picantc\libc\div.c",line = 116,ram = 9.0,rom = 54;
+Wdt_Delay_Ms(unsigned char):"D:\Program Files (x86)\Flowcode\v5\CAL\PIC\PIC_CAL_Delay.c",line = 118,ram = 2.0,rom = 22;
+FCM_Botao_pressionado(void):"d:\users\antonio\Desktop\Desktop 14-07-14\ProjFlow\Autochave_V02_kit.c",line = 873,ram = 0.0,rom = 40;
+FCM_opcao1(void):"d:\users\antonio\Desktop\Desktop 14-07-14\ProjFlow\Autochave_V02_kit.c",line = 927,ram = 14.0,rom = 160;
+FCD_LCDDisplay0_Clear(void):"d:\users\antonio\Desktop\Desktop 14-07-14\ProjFlow\Autochave_V02_kit.c",line = 470,ram = 0.0,rom = 38;
+FCD_LCDDisplay0_PrintString(unsigned char*,unsigned char):"d:\users\antonio\Desktop\Desktop 14-07-14\ProjFlow\Autochave_V02_kit.c",line = 596,ram = 4.0,rom = 52;
+FCD_LCDDisplay0_Cursor(unsigned char,unsigned char):"d:\users\antonio\Desktop\Desktop 14-07-14\ProjFlow\Autochave_V02_kit.c",line = 500,ram = 2.0,rom = 36;
+FCM_opcao2(void):"d:\users\antonio\Desktop\Desktop 14-07-14\ProjFlow\Autochave_V02_kit.c",line = 977,ram = 13.0,rom = 102;
+FCM_ON(void):"d:\users\antonio\Desktop\Desktop 14-07-14\ProjFlow\Autochave_V02_kit.c",line = 1045,ram = 10.0,rom = 92;
+FCM_OFF(void):"d:\users\antonio\Desktop\Desktop 14-07-14\ProjFlow\Autochave_V02_kit.c",line = 1072,ram = 8.0,rom = 96;
+FCM_execute(void):"d:\users\antonio\Desktop\Desktop 14-07-14\ProjFlow\Autochave_V02_kit.c",line = 1099,ram = 2.0,rom = 96;
+FCM_bitposicao(void):"d:\users\antonio\Desktop\Desktop 14-07-14\ProjFlow\Autochave_V02_kit.c",line = 1192,ram = 36.0,rom = 1352;
+FCD_LCDDisplay0_ClearLine(unsigned char):"d:\users\antonio\Desktop\Desktop 14-07-14\ProjFlow\Autochave_V02_kit.c",line = 657,ram = 3.0,rom = 50;
+FCD_LCDDisplay0_PrintNumber(signed short):"d:\users\antonio\Desktop\Desktop 14-07-14\ProjFlow\Autochave_V02_kit.c",line = 538,ram = 7.0,rom = 476;
+FCD_LCDDisplay0_RawSend(unsigned char,unsigned char):"d:\users\antonio\Desktop\Desktop 14-07-14\ProjFlow\Autochave_V02_kit.c",line = 387,ram = 3.0,rom = 142;
+FCD_LCDDisplay0_Start(void):"d:\users\antonio\Desktop\Desktop 14-07-14\ProjFlow\Autochave_V02_kit.c",line = 437,ram = 0.0,rom = 178;
+FCD_LCDDisplay0_Command(unsigned char):"d:\users\antonio\Desktop\Desktop 14-07-14\ProjFlow\Autochave_V02_kit.c",line = 487,ram = 1.0,rom = 20;
+FCD_LCDDisplay0_ScrollDisplay(unsigned char,unsigned char):"d:\users\antonio\Desktop\Desktop 14-07-14\ProjFlow\Autochave_V02_kit.c",line = 612,ram = 4.0,rom = 78;
+FC_CAL_Enable_ADC(unsigned char,unsigned char,unsigned char,unsigned char):"D:\Program Files (x86)\Flowcode\v5\CAL\PIC\PIC_CAL_ADC.c",line = 1475,ram = 5.0,rom = 78;
+FC_CAL_Sample_ADC(unsigned char):"D:\Program Files (x86)\Flowcode\v5\CAL\PIC\PIC_CAL_ADC.c",line = 1585,ram = 5.0,rom = 66;
+FC_CAL_Disable_ADC(void):"D:\Program Files (x86)\Flowcode\v5\CAL\PIC\PIC_CAL_ADC.c",line = 1605,ram = 0.0,rom = 20;
+FCD_ADC0_ReadAsInt(void):"d:\users\antonio\Desktop\Desktop 14-07-14\ProjFlow\Autochave_V02_kit.c",line = 740,ram = 4.0,rom = 46;
+main(void):"d:\users\antonio\Desktop\Desktop 14-07-14\ProjFlow\Autochave_V02_kit.c",line = 1725,ram = 23.0,rom = 416;
+interrupt(void):"d:\users\antonio\Desktop\Desktop 14-07-14\ProjFlow\Autochave_V02_kit.c",line = 1916,ram = 0.0,rom = 48;
+delay_us(unsigned char):"NoSourceFile",line = 0,ram = 0.0,rom = 8;
+delay_10us(unsigned char):"NoSourceFile",line = 0,ram = 0.0,rom = 24;
+delay_ms(unsigned char):"NoSourceFile",line = 0,ram = 0.0,rom = 72;
+delay_s(unsigned char):"NoSourceFile",line = 0,ram = 1.0,rom = 38;
+_startup(void):"NoSourceFile",line = 0,ram = 0.0,rom = 152;
+#HEAP_BLOCK: 0, 107, 1429;

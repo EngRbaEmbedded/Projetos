@@ -1,0 +1,95 @@
+LABCENTER PROTEUS TOOL INFORMATION FILE
+=======================================
+
+In case of difficulty, please e-mail support@labcenter.co.uk
+
+Tool set up for Proteus layout 'DuchaControl_ok6_seeed.LYT'.
+CADCAM generated at 15:32:49 on segunda-feira, 1 de dezembro de 2014.
+
+File List
+---------
+Top Copper              : DuchaControl_ok6_seeed - CADCAM Top Copper.TXT
+Bottom Copper           : DuchaControl_ok6_seeed - CADCAM Bottom Copper.TXT
+Top Silk Screen         : DuchaControl_ok6_seeed - CADCAM Top Silk Screen.TXT
+Bottom Silk Screen      : DuchaControl_ok6_seeed - CADCAM Bottom Silk Screen.TXT
+Top Solder Resist       : DuchaControl_ok6_seeed - CADCAM Top Solder Resist.TXT
+Bottom Solder Resist    : DuchaControl_ok6_seeed - CADCAM Bottom Solder Resist.TXT
+Top SMT Paste Mask      : DuchaControl_ok6_seeed - CADCAM Top SMT Paste Mask.TXT
+Bottom SMT Paste Mask   : DuchaControl_ok6_seeed - CADCAM Bottom SMT Paste Mask.TXT
+Mechanical 1            : DuchaControl_ok6_seeed - CADCAM Mechanical 1.TXT
+Drill                   : DuchaControl_ok6_seeed - CADCAM Drill.TXT
+
+Photoplotter Setup
+------------------
+Format: RS274X, ASCII, 2.4, imperial, absolute, eob=*, LZO
+Notes:  D=Diameter, S=Side, W=Width, H=Height
+
+D10	CIRCLE	D=0.5mm                                     DRAW
+D11	CIRCLE	D=0.7mm                                     DRAW
+D12	CIRCLE	D=1.2mm                                     DRAW
+D13	CIRCLE	D=1.27mm                                    FLASH
+D14	CIRCLE	D=0.3mm                                     DRAW
+D15	CIRCLE	D=0.03175mm                                 DRAW
+D16	CIRCLE	D=0.25mm                                    DRAW
+D17	CIRCLE	D=3.81mm                                    FLASH
+D18	CIRCLE	D=1.4mm                                     FLASH
+D19	SQUARE	S=1.27mm                                    FLASH
+D70	CIRCLE	D=3.05mm                                    FLASH
+D71	CIRCLE	D=2.03mm                                    FLASH
+D20	SMT	W=0.89mm              H=0.89mm              FLASH
+D21	SMT	W=1.8mm               H=1.14mm              FLASH
+D22	SMT	W=0.99mm              H=0.94mm              FLASH
+D23	CIRCLE	D=1.78mm                                    FLASH
+D24	CIRCLE	D=2.29mm                                    FLASH
+D25	CIRCLE	D=1.52mm                                    FLASH
+D26	SMT	W=1.14mm              H=1.8mm               FLASH
+D27	SQUARE	S=2.03mm                                    FLASH
+D28	SMT	W=1.02mm              H=1.27mm              FLASH
+D29	SMT	W=1.14mm              H=2.69mm              FLASH
+D72	SMT	W=0.61mm              H=0.61mm              FLASH
+D73	SMT	W=1.27mm              H=1.02mm              FLASH
+D30	CIRCLE	D=2.54mm                                    FLASH
+D31	SMT	W=0.94mm              H=1.45mm              FLASH
+D32	SMT	W=2.69mm              H=1.14mm              FLASH
+D33	SMT	W=3.4mm               H=1.24mm              FLASH
+D34	SMT	W=1.45mm              H=0.94mm              FLASH
+D35	CIRCLE	D=0.2mm                                     DRAW
+D36	CIRCLE	D=0.51mm                                    DRAW
+D37	CIRCLE	D=0.15mm                                    DRAW
+D38	CIRCLE	D=4.57mm                                    FLASH
+D39	CIRCLE	D=2.16mm                                    FLASH
+D40	SMT	W=2.03mm              H=2.03mm              FLASH
+D41	CIRCLE	D=2.79mm                                    FLASH
+D42	SMT	W=1.65mm              H=1.65mm              FLASH
+D43	SMT	W=2.57mm              H=1.9mm               FLASH
+D44	SMT	W=1.75mm              H=1.7mm               FLASH
+D45	SMT	W=1.9mm               H=2.57mm              FLASH
+D46	SMT	W=2.79mm              H=2.79mm              FLASH
+D47	SMT	W=1.78mm              H=2.03mm              FLASH
+D48	SMT	W=1.9mm               H=3.45mm              FLASH
+D49	SMT	W=1.37mm              H=1.37mm              FLASH
+D50	SMT	W=2.03mm              H=1.78mm              FLASH
+D51	CIRCLE	D=3.3mm                                     FLASH
+D52	SMT	W=1.7mm               H=2.21mm              FLASH
+D53	SMT	W=3.45mm              H=1.9mm               FLASH
+D54	SMT	W=4.17mm              H=2.01mm              FLASH
+D55	SMT	W=2.21mm              H=1.7mm               FLASH
+
+NC Drill Setup
+--------------
+Format: ASCII, 2.4, imperial, absolute, eob=<CR><LF>, no zero suppression.
+Notes:  Tool sizes are diameters. Layer sets are in brackets - 0=TOP, 15=BOTTOM, 1-14=INNER.
+
+T01	0.51mm (0-15)
+T02	2.03mm (0-15)
+T03	1.52mm (0-15)
+T04	0.81mm (0-15)
+T05	0.76mm (0-15)
+T06	0.64mm (0-15)
+T07	1.02mm (0-15)
+T08	0.89mm (0-15)
+T09	1.14mm (0-15)
+T10	0.91mm (0-15)
+
+
+[END OF FILE]

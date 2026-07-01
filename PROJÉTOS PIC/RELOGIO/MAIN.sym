@@ -1,0 +1,289 @@
+000     @SCRATCH
+001     @SCRATCH
+001     _RETURN_
+002     @SCRATCH
+003     @SCRATCH
+004     @INTERRUPT_AREA
+005     @INTERRUPT_AREA
+006     @INTERRUPT_AREA
+007     @INTERRUPT_AREA
+008     @INTERRUPT_AREA
+009     @INTERRUPT_AREA
+00A     @INTERRUPT_AREA
+00B     @INTERRUPT_AREA
+00C     @INTERRUPT_AREA
+00D     @INTERRUPT_AREA
+00E     @INTERRUPT_AREA
+00F     @INTERRUPT_AREA
+010     @INTERRUPT_AREA
+011     @INTERRUPT_AREA
+012     @INTERRUPT_AREA
+013     @INTERRUPT_AREA
+014     @INTERRUPT_AREA
+015     @INTERRUPT_AREA
+016     day
+017     mth
+018     yr
+019     dow
+01A     hr
+01B     min
+01C     sec
+01D     sinal
+01E     set
+01F     Almin
+020     Alhr
+021-022 ciclo
+023     flag
+024     flag3
+025     valor1
+026     valor2
+027     valor3
+028     contmedia
+029     sensor
+02A     Tmax
+02B     Tmin
+02C.0   flag2
+02C.1   A
+02C.2   B
+02D-030 temperatura
+031-034 media
+035-036 ciclo2
+037-038 acelerador
+039-03A Perc
+03B-03E V
+03F     selecao
+040     @PRINTF_D0_647.P1
+040     ds1307_init.seconds
+040     @PSTRINGCN_647.P1
+040-043 @PRINTF_L32D_647FPFPF.P2
+040     lcd_ini.conta
+040     ds1307_set_date_time.day
+040-041 @PRINTF_LU_647.P1
+040-043 @SFTOI.P2
+040     @PRINTF_U_647.P3
+040     ds1307_get_date.@SCRATCH1
+040     ds1307_get_time.@SCRATCH1
+040     RELOGIO_DATA.@SCRATCH1
+040     @PSTRINGC_647.@SCRATCH1
+040     CONTROLE_TEMP.@SCRATCH1
+040     ACELERADOR_MOTOR.@SCRATCH1
+041     @PRINTF_D0_647.P1
+041     @PRINTF_U_647.P2
+041     ds1307_set_date_time.mth
+041     ds1307_init.@SCRATCH1
+041     @PSTRINGC_647.@SCRATCH2
+041     @PSTRINGCN_647.@SCRATCH1
+041     CONTROLE_TEMP.@SCRATCH2
+041     ACELERADOR_MOTOR.@SCRATCH2
+042     ds1307_set_date_time.year
+042     @PRINTF_D0_647.@SCRATCH1
+042     @PSTRINGCN_647.@SCRATCH2
+042     CONTROLE_TEMP.@SCRATCH3
+042     ACELERADOR_MOTOR.@SCRATCH3
+042     @PRINTF_LU_647.@SCRATCH1
+043     ds1307_set_date_time.dow
+043     @PRINTF_D0_647.@SCRATCH2
+043     CONTROLE_TEMP.@SCRATCH4
+043     ACELERADOR_MOTOR.@SCRATCH4
+043     @PRINTF_LU_647.@SCRATCH2
+044-047 @DIVFF.P1
+044-047 @ADDFF.P2
+044     ds1307_set_date_time.hr
+044     @PRINTF_L32D_647FPFPF.P1
+044-045 @ITOF.P2
+044     @I2C_READ_1.P3
+044     @PRINTF_D0_647.@SCRATCH3
+044     CONTROLE_TEMP.@SCRATCH5
+044     @PRINTF_LU_647.@SCRATCH3
+045     ds1307_set_date_time.min
+045     bcd2bin.bcd_value
+045-046 @DIV1616.P1
+045     @I2C_READ_1.@SCRATCH1
+045     @PRINTF_D0_647.@SCRATCH4
+045     CONTROLE_TEMP.@SCRATCH6
+045     @PRINTF_L32D_647FPFPF.@SCRATCH1
+045     @PRINTF_LU_647.@SCRATCH4
+046     bcd2bin.temp
+046     @DIV88.P1
+046-047 @MUL1616.P2
+046     ds1307_set_date_time.sec
+046     @I2C_READ_1.@SCRATCH2
+046     @PRINTF_L32D_647FPFPF.@SCRATCH2
+046     @PRINTF_LU_647.@SCRATCH5
+047-048 @DIV1616.P1
+047     @DIV88.P2
+047     bin2bcd.binary_value
+047     ds1307_set_date_time.@SCRATCH1
+047     bcd2bin.@SCRATCH1
+047     @PRINTF_L32D_647FPFPF.@SCRATCH3
+047     @PRINTF_LU_647.@SCRATCH6
+048     bin2bcd.temp
+048-04B @ADDFF.P1
+048-04B @DIVFF.P2
+048     @I2C_WRITE_1.P3
+048-049 @MUL1616.P4
+048     @DIV88.@SCRATCH1
+048     @PRINTF_L32D_647FPFPF.@SCRATCH4
+048     @PRINTF_LU_647.@SCRATCH7
+049     bin2bcd.retval
+049     @DIV1616.@SCRATCH1
+049     @PRINTF_L32D_647FPFPF.@SCRATCH5
+04A     @MUL1616.@SCRATCH1
+04A     @PRINTF_L32D_647FPFPF.@SCRATCH6
+04B     @PRINTF_L32D_647FPFPF.@SCRATCH7
+04C     @ADDFF.@SCRATCH1
+04C     @PRINTF_L32D_647FPFPF.@SCRATCH8
+04C     @DIVFF.@SCRATCH1
+04D-050 @FTOSD.P1
+04D-050 @DIV3232.P2
+04D     lcd_escreve.c
+04D-050 @MULFF.P1
+04D     @ADDFF.@SCRATCH2
+04D     @DIVFF.@SCRATCH2
+04E     @delay_ms1.P1
+04E     lcd_pos_xy.x
+04E     @ADDFF.@SCRATCH3
+04E     @DIVFF.@SCRATCH3
+04F     lcd_pos_xy.y
+04F     @ADDFF.@SCRATCH4
+04F     @DIVFF.@SCRATCH4
+050     lcd_pos_xy.endereco
+050     @ADDFF.@SCRATCH5
+050     @DIVFF.@SCRATCH5
+051-054 @DIV3232.P1
+051-054 @MULFF.P2
+051     lcd_envia_byte.nivel
+051     @ADDFF.@SCRATCH6
+051     @FTOSD.@SCRATCH1
+051     @DIVFF.@SCRATCH6
+052     lcd_envia_byte.dado
+052     @ADDFF.@SCRATCH7
+053     lcd_cmd.cmd
+053     @ADDFF.@SCRATCH8
+055     @MULFF.@SCRATCH1
+055     @DIV3232.@SCRATCH1
+056     @MULFF.@SCRATCH2
+056     @DIV3232.@SCRATCH2
+057     @MULFF.@SCRATCH3
+057     @DIV3232.@SCRATCH3
+058     @DIV3232.@SCRATCH4
+059     @DIV3232.@SCRATCH5
+F83     PSP_DATA
+FB4.6   C1OUT
+FB4.7   C2OUT
+FBB     CCP_2
+FBB     CCP_2_LOW
+FBC     CCP_2_HIGH
+FBE     CCP_1_LOW
+FBE     CCP_1
+FBF     CCP_1_HIGH
+FE1-FE2 @READ_PACKED_MEMORY.P1
+FE1-FE2 @WRITE_PACKED_MEMORY.P2
+FE9-FEA @WRITE_PACKED_MEMORY.P1
+FE9-FEA @READ_PACKED_MEMORY.P2
+FE9-FEA @READ_PROGRAM_MEMORY.P3
+FE9-FEA @WRITE_PROGRAM_MEMORY.P4
+FF6-FF8 @WRITE_PROGRAM_MEMORY.P1
+FF6-FF8 @READ_PROGRAM_MEMORY.P2
+
+ROM Allocation:
+000096  @const694.call
+000098  @const696.call
+00009A  @const697.call
+00009C  @const698.call
+00009E  @const699.call
+0000A0  @const700.call
+0000A2  @const701.call
+0000B6  @const702.call
+0000C4  @const711.call
+0000C6  @const712.call
+0000CC  @const713.call
+0000E0  @const714.call
+0000F4  @const729.call
+000110  @const735.call
+000122  @const736.call
+000134  @const737.call
+000146  @const738.call
+00015C  @const742.call
+00015E  @const743.call
+000164  @const755.call
+000176  @const756.call
+000184  @const774.call
+000186  @const775.call
+00019A  @const778.call
+0001A4  EXT2_ISR
+0001C0  @delay_ms1
+0001E6  lcd_cmd
+0001F6  lcd_ini
+000244  @I2C_WRITE_1
+000294  @I2C_READ_1
+0002E2  bcd2bin
+000308  bin2bcd
+00032C  ds1307_init
+000408  lcd_envia_byte
+00042E  lcd_pos_xy
+00044E  lcd_escreve
+000494  ds1307_set_date_time
+000546  @PSTRINGC_647
+000566  @DIV88
+00058E  @PRINTF_D0_647
+000638  @PSTRINGCN_647
+000656  RELOGIO_DATA
+000656  ds1307_get_date
+0006F8  ds1307_get_time
+000B1E  @ITOF
+000B54  @MULFF
+000C46  @PRINTF_U_647
+000CB2  @DIV1616
+000CF4  @MUL1616
+000D12  @ADDFF
+000F7E  @SFTOI
+000FB6  @FTOSD
+000FF6  @DIV3232
+001084  @PRINTF_L32D_647FPFPF
+001204  CONTROLE_TEMP
+001586  @DIVFF
+0016E0  @PRINTF_LU_647
+001796  ACELERADOR_MOTOR
+00193A  @cinit1
+00193A  MAIN
+001996  @cinit2
+001A3A  @goto11194
+
+Project Directory:
+    F:\Projétos\PROJÉTOS PIC\RELOGIO\
+
+Project Files:
+    MAIN.c                                                  [20-out-11 07:44  CRC=08D77FDD]
+    BIOS.h                                                  [16-dez-11 07:00  CRC=D872A938]
+    C:\Program Files (x86)\PICC\Devices\18F4520.h           [21-jun-13 16:05  CRC=A6EEBE86]
+    lcd8b.c                                                 [11-mar-09 09:53  CRC=6011C377]
+    RELOGIO_DATA.c                                          [19-out-11 14:56  CRC=05721223]
+    ds1307.c                                                [16-dez-11 07:30  CRC=53970BAD]
+    CONTROLE_TEMP.c                                         [16-dez-11 07:17  CRC=BEC05E75]
+    ACELERADOR_MOTOR.c                                      [16-dez-11 07:36  CRC=FB23A817]
+
+Source signature=F65B7785
+
+Units:
+    MAIN (main)
+
+Compiler Settings:
+    Processor:      PIC18F4520
+    Pointer Size:   16
+    ADC Range:      0-1023
+    Opt Level:      9
+    Short,Int,Long: UNSIGNED: 1,8,16
+    Float,Double:   32,32
+
+Output Files:
+    XREF file:   MAIN.xsym
+    Errors:      MAIN.err
+    Ext Symbols: MAIN.esym
+    INHX32:      MAIN.hex
+    Symbols:     MAIN.sym
+    List:        MAIN.lst
+    Debug/COFF:  MAIN.cof
+    Project:     MAIN.ccspjt
+    Call Tree:   MAIN.tre
+    Statistics:  MAIN.STA

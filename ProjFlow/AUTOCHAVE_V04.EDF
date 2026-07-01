@@ -1,0 +1,1535 @@
+(PCB AUTOCHAVE_V04
+ (parser
+  (host_cad ARES)
+  (host_version 8.1 SP1)
+ )
+ (resolution mm 100000)
+ (unit mm)
+ (structure
+  (boundary (rect pcb -100.16560 -74.10160 99.10160 74.10160))
+  (boundary (path signal 0.20320 -99.00000 -74.00000 99.00000 -74.00000 99.00000 74.00000
+   -99.00000 74.00000 -99.00000 -74.00000))
+  (keepout
+   (path signal 0.20320 -98.00000 -73.00000 98.00000 -73.00000 98.00000 73.00000 -98.00000 73.00000
+    -98.00000 -73.00000)
+  )
+  (flip_style mirror_first)
+  (layer TOP (type signal) (direction horizontal))
+  (layer I1 (type signal) (direction off))
+  (layer I2 (type signal) (direction off))
+  (layer I3 (type signal) (direction off))
+  (layer I4 (type signal) (direction off))
+  (layer I5 (type signal) (direction off))
+  (layer I6 (type signal) (direction off))
+  (layer I7 (type signal) (direction off))
+  (layer I8 (type signal) (direction off))
+  (layer I9 (type signal) (direction off))
+  (layer I10 (type signal) (direction off))
+  (layer I11 (type signal) (direction off))
+  (layer I12 (type signal) (direction off))
+  (layer I13 (type signal) (direction off))
+  (layer I14 (type signal) (direction off))
+  (layer BOT (type signal) (direction off))
+  (grid via  0.63500)
+  (grid wire 0.63500)
+  (control
+   (via_at_smd off)
+   (off_grid on)
+  )
+  (via
+   $VIA_POWER
+   $VIA_SIGNAL
+   (spare
+   )
+  )
+  (rule
+   (width 0.25400)
+   (clearance 0.38100)
+   (clearance 0.25400 (type wire_via))
+   (clearance 0.25400 (type wire_smd))
+   (clearance 0.25400 (type wire_pin))
+   (clearance 0.25400 (type wire_wire))
+   (clearance 0.25400 (type via_pin))
+   (clearance 0.25400 (type via_via))
+   (clearance 0.25400 (type via_smd))
+  )
+ )
+ (placement
+  (component "SIL-100-02R_BAT1" (place BAT1 -94.00000 58.00000 front 0))
+  (component CAPC1608X87_C3 (place C3 -96.00000 53.00000 front 0))
+  (component P1_U8 (place U8 -96.00000 48.00000 front 90))
+  (component CAPC1608X87_C4 (place C4 -93.00000 51.00000 front 270))
+  (component 0805_R6 (place R6 -85.00000 49.00000 front 90))
+  (component RESC2012X50_R8 (place R8 -85.00000 54.00000 front 90))
+  (component DIODE25_D2 (place D2 -85.00000 59.00000 front 90))
+  (component CAPC1608X87_C5 (place C5 -88.00000 49.00000 front 180))
+  (component DO41_D1 (place D1 -81.00000 56.00000 front 270))
+  (component 0805_R7 (place R7 -84.00000 46.00000 front 180))
+  (component DO41_D3 (place D3 -81.00000 41.00000 front 180))
+  (component "SW-PUSH1_RES" (place RES -86.00000 29.00000 front 180))
+  (component 0805_R1 (place R1 -91.00000 18.00000 front 90))
+  (component 0805_R2 (place R2 -86.00000 18.00000 front 90))
+  (component 0805_R3 (place R3 -81.00000 18.00000 front 90))
+  (component 0805_R4 (place R4 -76.00000 18.00000 front 90))
+  (component 0805_R5 (place R5 -71.00000 18.00000 front 90))
+  (component "SW-PUSH1_SELECTION" (place SELECTION -71.00000 7.00000 front 180))
+  (component "SW-PUSH1_OPCL" (place OPCL -89.08000 9.54000 front 0))
+  (component "SW-PUSH1_LATCH" (place LATCH -89.00000 -5.00000 front 0))
+  (component "SW-PUSH1_MEMO" (place MEMO -76.00000 -5.00000 front 0))
+  (component "SW-PUSH1_UNLATCH" (place UNLATCH -60.00000 0.00000 front 180))
+  (component "PRE-THUMB_RV1" (place RV1 -86.00000 -21.00000 front 180))
+  (component DIL40_U9 (place U9 25.00000 11.00000 front 180))
+  (component CAPC0603X33_C1 (place C1 -4.00000 14.00000 front 180))
+  (component CAPC0603X33_C2 (place C2 -6.00000 14.00000 front 180))
+  (component XTAL18_X2 (place X2 -3.00000 20.00000 front 180))
+  (component "CONN-DIL14_LCD1" (place LCD1 -8.00000 -34.00000 front 0))
+  (component DIL16_U1 (place U1 -39.00000 55.00000 front -90))
+  (component DIL16_U2 (place U2 -19.00000 55.00000 front -90))
+  (component DIL16_U3 (place U3 1.00000 55.00000 front -90))
+  (component DIL16_U4 (place U4 21.00000 55.00000 front -90))
+  (component DIL16_U5 (place U5 41.00000 55.00000 front -90))
+  (component DIL16_U6 (place U6 61.00000 55.00000 front -90))
+  (component DIL16_U7 (place U7 81.00000 55.00000 front -90))
+  (component DIL16_U10 (place U10 -59.00000 55.00000 front -90))
+ )
+ (library
+  (image "SIL-100-02R_BAT1" (side front)
+   (outline (rect TOP -2.64160 -2.64160 5.18160 11.53160))
+   (pin PS0 (rotate 0) 0 0.00000 0.00000)
+   (pin PS0 (rotate 0) 1 2.54000 0.00000)
+  )
+  (image CAPC1608X87_C3 (side front)
+   (outline (rect TOP -0.77500 -0.77500 2.37500 0.77500))
+   (pin PS1 (rotate 0) 0 0.00000 0.00000)
+   (pin PS1 (rotate 0) 1 1.60000 0.00000)
+  )
+  (image P1_U8 (side front)
+   (outline (rect TOP -3.91160 -1.37160 3.91160 2.64160))
+   (pin PS2 (rotate 0) 0 -2.54000 0.00000)
+   (pin PS2 (rotate 0) 1 0.00000 0.00000)
+   (pin PS2 (rotate 0) 2 2.54000 0.00000)
+  )
+  (image CAPC1608X87_C4 (side front)
+   (outline (rect TOP -0.77500 -0.77500 2.37500 0.77500))
+   (pin PS1 (rotate 0) 0 0.00000 0.00000)
+   (pin PS1 (rotate 0) 1 1.60000 0.00000)
+  )
+  (image 0805_R6 (side front)
+   (outline (rect TOP -0.50800 -0.73660 2.64160 0.68580))
+   (pin PS3 (rotate 0) 0 0.00000 0.00000)
+   (pin PS3 (rotate 0) 1 2.13360 0.00000)
+  )
+  (image RESC2012X50_R8 (side front)
+   (outline (rect TOP -0.77500 -1.02500 2.77500 1.02500))
+   (pin PS4 (rotate 0) 0 0.00000 0.00000)
+   (pin PS4 (rotate 0) 1 2.00000 0.00000)
+  )
+  (image DIODE25_D2 (side front)
+   (outline (rect TOP -0.88900 -0.88900 7.23900 0.88900))
+   (pin PS5 (rotate 0) 0 0.00000 0.00000)
+   (pin PS5 (rotate 0) 1 6.35000 0.00000)
+  )
+  (image CAPC1608X87_C5 (side front)
+   (outline (rect TOP -0.77500 -0.77500 2.37500 0.77500))
+   (pin PS1 (rotate 0) 0 0.00000 0.00000)
+   (pin PS1 (rotate 0) 1 1.60000 0.00000)
+  )
+  (image DO41_D1 (side front)
+   (outline (rect TOP -1.14300 -1.42240 11.30300 1.44780))
+   (pin PS6 (rotate 0) 0 10.16000 0.00000)
+   (pin PS6 (rotate 0) 1 0.00000 0.00000)
+  )
+  (image 0805_R7 (side front)
+   (outline (rect TOP -0.50800 -0.73660 2.64160 0.68580))
+   (pin PS3 (rotate 0) 0 0.00000 0.00000)
+   (pin PS3 (rotate 0) 1 2.13360 0.00000)
+  )
+  (image DO41_D3 (side front)
+   (outline (rect TOP -1.14300 -1.42240 11.30300 1.44780))
+   (pin PS6 (rotate 0) 0 10.16000 0.00000)
+   (pin PS6 (rotate 0) 1 0.00000 0.00000)
+  )
+  (image "SW-PUSH1_RES" (side front)
+   (outline (rect TOP -3.91160 -7.72160 8.99160 5.18160))
+   (pin PS7 (rotate 0) 0 0.00000 -2.54000)
+   (pin PS7 (rotate 0) 1 0.00000 0.00000)
+   (pin PS7 (rotate 0) 2 5.08000 -2.54000)
+   (pin PS7 (rotate 0) 3 5.08000 0.00000)
+  )
+  (image 0805_R1 (side front)
+   (outline (rect TOP -0.50800 -0.73660 2.64160 0.68580))
+   (pin PS3 (rotate 0) 0 0.00000 0.00000)
+   (pin PS3 (rotate 0) 1 2.13360 0.00000)
+  )
+  (image 0805_R2 (side front)
+   (outline (rect TOP -0.50800 -0.73660 2.64160 0.68580))
+   (pin PS3 (rotate 0) 0 0.00000 0.00000)
+   (pin PS3 (rotate 0) 1 2.13360 0.00000)
+  )
+  (image 0805_R3 (side front)
+   (outline (rect TOP -0.50800 -0.73660 2.64160 0.68580))
+   (pin PS3 (rotate 0) 0 0.00000 0.00000)
+   (pin PS3 (rotate 0) 1 2.13360 0.00000)
+  )
+  (image 0805_R4 (side front)
+   (outline (rect TOP -0.50800 -0.73660 2.64160 0.68580))
+   (pin PS3 (rotate 0) 0 0.00000 0.00000)
+   (pin PS3 (rotate 0) 1 2.13360 0.00000)
+  )
+  (image 0805_R5 (side front)
+   (outline (rect TOP -0.50800 -0.73660 2.64160 0.68580))
+   (pin PS3 (rotate 0) 0 0.00000 0.00000)
+   (pin PS3 (rotate 0) 1 2.13360 0.00000)
+  )
+  (image "SW-PUSH1_SELECTION" (side front)
+   (outline (rect TOP -3.91160 -7.72160 8.99160 5.18160))
+   (pin PS7 (rotate 0) 0 0.00000 -2.54000)
+   (pin PS7 (rotate 0) 1 0.00000 0.00000)
+   (pin PS7 (rotate 0) 2 5.08000 -2.54000)
+   (pin PS7 (rotate 0) 3 5.08000 0.00000)
+  )
+  (image "SW-PUSH1_OPCL" (side front)
+   (outline (rect TOP -3.91160 -7.72160 8.99160 5.18160))
+   (pin PS7 (rotate 0) 0 0.00000 -2.54000)
+   (pin PS7 (rotate 0) 1 0.00000 0.00000)
+   (pin PS7 (rotate 0) 2 5.08000 -2.54000)
+   (pin PS7 (rotate 0) 3 5.08000 0.00000)
+  )
+  (image "SW-PUSH1_LATCH" (side front)
+   (outline (rect TOP -3.91160 -7.72160 8.99160 5.18160))
+   (pin PS7 (rotate 0) 0 0.00000 -2.54000)
+   (pin PS7 (rotate 0) 1 0.00000 0.00000)
+   (pin PS7 (rotate 0) 2 5.08000 -2.54000)
+   (pin PS7 (rotate 0) 3 5.08000 0.00000)
+  )
+  (image "SW-PUSH1_MEMO" (side front)
+   (outline (rect TOP -3.91160 -7.72160 8.99160 5.18160))
+   (pin PS7 (rotate 0) 0 0.00000 -2.54000)
+   (pin PS7 (rotate 0) 1 0.00000 0.00000)
+   (pin PS7 (rotate 0) 2 5.08000 -2.54000)
+   (pin PS7 (rotate 0) 3 5.08000 0.00000)
+  )
+  (image "SW-PUSH1_UNLATCH" (side front)
+   (outline (rect TOP -3.91160 -7.72160 8.99160 5.18160))
+   (pin PS7 (rotate 0) 0 0.00000 -2.54000)
+   (pin PS7 (rotate 0) 1 0.00000 0.00000)
+   (pin PS7 (rotate 0) 2 5.08000 -2.54000)
+   (pin PS7 (rotate 0) 3 5.08000 0.00000)
+  )
+  (image "PRE-THUMB_RV1" (side front)
+   (outline (rect TOP -3.91160 -2.00660 3.91160 9.62660))
+   (pin PS8 (rotate 0) 0 -2.54000 0.00000)
+   (pin PS8 (rotate 0) 1 2.54000 0.00000)
+   (pin PS8 (rotate 0) 2 0.00000 0.00000)
+  )
+  (image DIL40_U9 (side front)
+   (outline (rect TOP -1.37160 -0.63500 49.63160 15.87500))
+   (pin PS9 (rotate 0) 0 0.00000 0.00000)
+   (pin PS10 (rotate 0) 1 2.54000 0.00000)
+   (pin PS10 (rotate 0) 2 5.08000 0.00000)
+   (pin PS10 (rotate 0) 3 7.62000 0.00000)
+   (pin PS10 (rotate 0) 4 10.16000 0.00000)
+   (pin PS10 (rotate 0) 5 12.70000 0.00000)
+   (pin PS10 (rotate 0) 6 15.24000 0.00000)
+   (pin PS10 (rotate 0) 7 17.78000 0.00000)
+   (pin PS10 (rotate 0) 8 20.32000 0.00000)
+   (pin PS10 (rotate 0) 9 22.86000 0.00000)
+   (pin PS10 (rotate 0) 10 25.40000 0.00000)
+   (pin PS10 (rotate 0) 11 27.94000 0.00000)
+   (pin PS10 (rotate 0) 12 30.48000 0.00000)
+   (pin PS10 (rotate 0) 13 33.02000 0.00000)
+   (pin PS10 (rotate 0) 14 35.56000 0.00000)
+   (pin PS10 (rotate 0) 15 38.10000 0.00000)
+   (pin PS10 (rotate 0) 16 40.64000 0.00000)
+   (pin PS10 (rotate 0) 17 43.18000 0.00000)
+   (pin PS10 (rotate 0) 18 45.72000 0.00000)
+   (pin PS10 (rotate 0) 19 48.26000 0.00000)
+   (pin PS10 (rotate -180) 20 48.26000 15.24000)
+   (pin PS10 (rotate -180) 21 45.72000 15.24000)
+   (pin PS10 (rotate -180) 22 43.18000 15.24000)
+   (pin PS10 (rotate -180) 23 40.64000 15.24000)
+   (pin PS10 (rotate -180) 24 38.10000 15.24000)
+   (pin PS10 (rotate -180) 25 35.56000 15.24000)
+   (pin PS10 (rotate -180) 26 33.02000 15.24000)
+   (pin PS10 (rotate -180) 27 30.48000 15.24000)
+   (pin PS10 (rotate -180) 28 27.94000 15.24000)
+   (pin PS10 (rotate -180) 29 25.40000 15.24000)
+   (pin PS10 (rotate -180) 30 22.86000 15.24000)
+   (pin PS10 (rotate -180) 31 20.32000 15.24000)
+   (pin PS10 (rotate -180) 32 17.78000 15.24000)
+   (pin PS10 (rotate -180) 33 15.24000 15.24000)
+   (pin PS10 (rotate -180) 34 12.70000 15.24000)
+   (pin PS10 (rotate -180) 35 10.16000 15.24000)
+   (pin PS10 (rotate -180) 36 7.62000 15.24000)
+   (pin PS10 (rotate -180) 37 5.08000 15.24000)
+   (pin PS10 (rotate -180) 38 2.54000 15.24000)
+   (pin PS10 (rotate -180) 39 0.00000 15.24000)
+  )
+  (image CAPC0603X33_C1 (side front)
+   (outline (rect TOP -0.42500 -0.37500 1.12500 0.37500))
+   (pin PS11 (rotate 90) 0 0.00000 0.00000)
+   (pin PS11 (rotate 90) 1 0.70000 0.00000)
+  )
+  (image CAPC0603X33_C2 (side front)
+   (outline (rect TOP -0.42500 -0.37500 1.12500 0.37500))
+   (pin PS11 (rotate 90) 0 0.00000 0.00000)
+   (pin PS11 (rotate 90) 1 0.70000 0.00000)
+  )
+  (image XTAL18_X2 (side front)
+   (outline (rect TOP -2.64160 -2.64160 7.72160 2.64160))
+   (pin PS8 (rotate 0) 0 0.00000 0.00000)
+   (pin PS8 (rotate 0) 1 5.08000 0.00000)
+  )
+  (image "CONN-DIL14_LCD1" (side front)
+   (outline (rect TOP -1.37160 -1.37160 16.61160 3.91160))
+   (pin PS2 (rotate 0) 0 0.00000 0.00000)
+   (pin PS2 (rotate 0) 1 2.54000 0.00000)
+   (pin PS2 (rotate 0) 2 5.08000 0.00000)
+   (pin PS2 (rotate 0) 3 7.62000 0.00000)
+   (pin PS2 (rotate 0) 4 10.16000 0.00000)
+   (pin PS2 (rotate 0) 5 12.70000 0.00000)
+   (pin PS2 (rotate 0) 6 15.24000 0.00000)
+   (pin PS2 (rotate 0) 7 15.24000 2.54000)
+   (pin PS2 (rotate 0) 8 12.70000 2.54000)
+   (pin PS2 (rotate 0) 9 10.16000 2.54000)
+   (pin PS2 (rotate 0) 10 7.62000 2.54000)
+   (pin PS2 (rotate 0) 11 5.08000 2.54000)
+   (pin PS2 (rotate 0) 12 2.54000 2.54000)
+   (pin PS2 (rotate 0) 13 0.00000 2.54000)
+  )
+  (image DIL16_U1 (side front)
+   (outline (rect TOP -1.37160 -0.63500 19.15160 8.25500))
+   (pin PS9 (rotate 0) 0 0.00000 0.00000)
+   (pin PS10 (rotate 0) 1 2.54000 0.00000)
+   (pin PS10 (rotate 0) 2 5.08000 0.00000)
+   (pin PS10 (rotate 0) 3 7.62000 0.00000)
+   (pin PS10 (rotate 0) 4 10.16000 0.00000)
+   (pin PS10 (rotate 0) 5 12.70000 0.00000)
+   (pin PS10 (rotate 0) 6 15.24000 0.00000)
+   (pin PS10 (rotate 0) 7 17.78000 0.00000)
+   (pin PS10 (rotate 0) 8 17.78000 7.62000)
+   (pin PS10 (rotate 0) 9 15.24000 7.62000)
+   (pin PS10 (rotate 0) 10 12.70000 7.62000)
+   (pin PS10 (rotate 0) 11 10.16000 7.62000)
+   (pin PS10 (rotate 0) 12 7.62000 7.62000)
+   (pin PS10 (rotate 0) 13 5.08000 7.62000)
+   (pin PS10 (rotate 0) 14 2.54000 7.62000)
+   (pin PS10 (rotate 0) 15 0.00000 7.62000)
+  )
+  (image DIL16_U2 (side front)
+   (outline (rect TOP -1.37160 -0.63500 19.15160 8.25500))
+   (pin PS9 (rotate 0) 0 0.00000 0.00000)
+   (pin PS10 (rotate 0) 1 2.54000 0.00000)
+   (pin PS10 (rotate 0) 2 5.08000 0.00000)
+   (pin PS10 (rotate 0) 3 7.62000 0.00000)
+   (pin PS10 (rotate 0) 4 10.16000 0.00000)
+   (pin PS10 (rotate 0) 5 12.70000 0.00000)
+   (pin PS10 (rotate 0) 6 15.24000 0.00000)
+   (pin PS10 (rotate 0) 7 17.78000 0.00000)
+   (pin PS10 (rotate 0) 8 17.78000 7.62000)
+   (pin PS10 (rotate 0) 9 15.24000 7.62000)
+   (pin PS10 (rotate 0) 10 12.70000 7.62000)
+   (pin PS10 (rotate 0) 11 10.16000 7.62000)
+   (pin PS10 (rotate 0) 12 7.62000 7.62000)
+   (pin PS10 (rotate 0) 13 5.08000 7.62000)
+   (pin PS10 (rotate 0) 14 2.54000 7.62000)
+   (pin PS10 (rotate 0) 15 0.00000 7.62000)
+  )
+  (image DIL16_U3 (side front)
+   (outline (rect TOP -1.37160 -0.63500 19.15160 8.25500))
+   (pin PS9 (rotate 0) 0 0.00000 0.00000)
+   (pin PS10 (rotate 0) 1 2.54000 0.00000)
+   (pin PS10 (rotate 0) 2 5.08000 0.00000)
+   (pin PS10 (rotate 0) 3 7.62000 0.00000)
+   (pin PS10 (rotate 0) 4 10.16000 0.00000)
+   (pin PS10 (rotate 0) 5 12.70000 0.00000)
+   (pin PS10 (rotate 0) 6 15.24000 0.00000)
+   (pin PS10 (rotate 0) 7 17.78000 0.00000)
+   (pin PS10 (rotate 0) 8 17.78000 7.62000)
+   (pin PS10 (rotate 0) 9 15.24000 7.62000)
+   (pin PS10 (rotate 0) 10 12.70000 7.62000)
+   (pin PS10 (rotate 0) 11 10.16000 7.62000)
+   (pin PS10 (rotate 0) 12 7.62000 7.62000)
+   (pin PS10 (rotate 0) 13 5.08000 7.62000)
+   (pin PS10 (rotate 0) 14 2.54000 7.62000)
+   (pin PS10 (rotate 0) 15 0.00000 7.62000)
+  )
+  (image DIL16_U4 (side front)
+   (outline (rect TOP -1.37160 -0.63500 19.15160 8.25500))
+   (pin PS9 (rotate 0) 0 0.00000 0.00000)
+   (pin PS10 (rotate 0) 1 2.54000 0.00000)
+   (pin PS10 (rotate 0) 2 5.08000 0.00000)
+   (pin PS10 (rotate 0) 3 7.62000 0.00000)
+   (pin PS10 (rotate 0) 4 10.16000 0.00000)
+   (pin PS10 (rotate 0) 5 12.70000 0.00000)
+   (pin PS10 (rotate 0) 6 15.24000 0.00000)
+   (pin PS10 (rotate 0) 7 17.78000 0.00000)
+   (pin PS10 (rotate 0) 8 17.78000 7.62000)
+   (pin PS10 (rotate 0) 9 15.24000 7.62000)
+   (pin PS10 (rotate 0) 10 12.70000 7.62000)
+   (pin PS10 (rotate 0) 11 10.16000 7.62000)
+   (pin PS10 (rotate 0) 12 7.62000 7.62000)
+   (pin PS10 (rotate 0) 13 5.08000 7.62000)
+   (pin PS10 (rotate 0) 14 2.54000 7.62000)
+   (pin PS10 (rotate 0) 15 0.00000 7.62000)
+  )
+  (image DIL16_U5 (side front)
+   (outline (rect TOP -1.37160 -0.63500 19.15160 8.25500))
+   (pin PS9 (rotate 0) 0 0.00000 0.00000)
+   (pin PS10 (rotate 0) 1 2.54000 0.00000)
+   (pin PS10 (rotate 0) 2 5.08000 0.00000)
+   (pin PS10 (rotate 0) 3 7.62000 0.00000)
+   (pin PS10 (rotate 0) 4 10.16000 0.00000)
+   (pin PS10 (rotate 0) 5 12.70000 0.00000)
+   (pin PS10 (rotate 0) 6 15.24000 0.00000)
+   (pin PS10 (rotate 0) 7 17.78000 0.00000)
+   (pin PS10 (rotate 0) 8 17.78000 7.62000)
+   (pin PS10 (rotate 0) 9 15.24000 7.62000)
+   (pin PS10 (rotate 0) 10 12.70000 7.62000)
+   (pin PS10 (rotate 0) 11 10.16000 7.62000)
+   (pin PS10 (rotate 0) 12 7.62000 7.62000)
+   (pin PS10 (rotate 0) 13 5.08000 7.62000)
+   (pin PS10 (rotate 0) 14 2.54000 7.62000)
+   (pin PS10 (rotate 0) 15 0.00000 7.62000)
+  )
+  (image DIL16_U6 (side front)
+   (outline (rect TOP -1.37160 -0.63500 19.15160 8.25500))
+   (pin PS9 (rotate 0) 0 0.00000 0.00000)
+   (pin PS10 (rotate 0) 1 2.54000 0.00000)
+   (pin PS10 (rotate 0) 2 5.08000 0.00000)
+   (pin PS10 (rotate 0) 3 7.62000 0.00000)
+   (pin PS10 (rotate 0) 4 10.16000 0.00000)
+   (pin PS10 (rotate 0) 5 12.70000 0.00000)
+   (pin PS10 (rotate 0) 6 15.24000 0.00000)
+   (pin PS10 (rotate 0) 7 17.78000 0.00000)
+   (pin PS10 (rotate 0) 8 17.78000 7.62000)
+   (pin PS10 (rotate 0) 9 15.24000 7.62000)
+   (pin PS10 (rotate 0) 10 12.70000 7.62000)
+   (pin PS10 (rotate 0) 11 10.16000 7.62000)
+   (pin PS10 (rotate 0) 12 7.62000 7.62000)
+   (pin PS10 (rotate 0) 13 5.08000 7.62000)
+   (pin PS10 (rotate 0) 14 2.54000 7.62000)
+   (pin PS10 (rotate 0) 15 0.00000 7.62000)
+  )
+  (image DIL16_U7 (side front)
+   (outline (rect TOP -1.37160 -0.63500 19.15160 8.25500))
+   (pin PS9 (rotate 0) 0 0.00000 0.00000)
+   (pin PS10 (rotate 0) 1 2.54000 0.00000)
+   (pin PS10 (rotate 0) 2 5.08000 0.00000)
+   (pin PS10 (rotate 0) 3 7.62000 0.00000)
+   (pin PS10 (rotate 0) 4 10.16000 0.00000)
+   (pin PS10 (rotate 0) 5 12.70000 0.00000)
+   (pin PS10 (rotate 0) 6 15.24000 0.00000)
+   (pin PS10 (rotate 0) 7 17.78000 0.00000)
+   (pin PS10 (rotate 0) 8 17.78000 7.62000)
+   (pin PS10 (rotate 0) 9 15.24000 7.62000)
+   (pin PS10 (rotate 0) 10 12.70000 7.62000)
+   (pin PS10 (rotate 0) 11 10.16000 7.62000)
+   (pin PS10 (rotate 0) 12 7.62000 7.62000)
+   (pin PS10 (rotate 0) 13 5.08000 7.62000)
+   (pin PS10 (rotate 0) 14 2.54000 7.62000)
+   (pin PS10 (rotate 0) 15 0.00000 7.62000)
+  )
+  (image DIL16_U10 (side front)
+   (outline (rect TOP -1.37160 -0.63500 19.15160 8.25500))
+   (pin PS9 (rotate 0) 0 0.00000 0.00000)
+   (pin PS10 (rotate 0) 1 2.54000 0.00000)
+   (pin PS10 (rotate 0) 2 5.08000 0.00000)
+   (pin PS10 (rotate 0) 3 7.62000 0.00000)
+   (pin PS10 (rotate 0) 4 10.16000 0.00000)
+   (pin PS10 (rotate 0) 5 12.70000 0.00000)
+   (pin PS10 (rotate 0) 6 15.24000 0.00000)
+   (pin PS10 (rotate 0) 7 17.78000 0.00000)
+   (pin PS10 (rotate 0) 8 17.78000 7.62000)
+   (pin PS10 (rotate 0) 9 15.24000 7.62000)
+   (pin PS10 (rotate 0) 10 12.70000 7.62000)
+   (pin PS10 (rotate 0) 11 10.16000 7.62000)
+   (pin PS10 (rotate 0) 12 7.62000 7.62000)
+   (pin PS10 (rotate 0) 13 5.08000 7.62000)
+   (pin PS10 (rotate 0) 14 2.54000 7.62000)
+   (pin PS10 (rotate 0) 15 0.00000 7.62000)
+  )
+  (padstack PS0 (absolute on)
+   (shape (circle TOP 2.03200 0 0))
+   (shape (circle I1 2.03200 0 0))
+   (shape (circle I2 2.03200 0 0))
+   (shape (circle I3 2.03200 0 0))
+   (shape (circle I4 2.03200 0 0))
+   (shape (circle I5 2.03200 0 0))
+   (shape (circle I6 2.03200 0 0))
+   (shape (circle I7 2.03200 0 0))
+   (shape (circle I8 2.03200 0 0))
+   (shape (circle I9 2.03200 0 0))
+   (shape (circle I10 2.03200 0 0))
+   (shape (circle I11 2.03200 0 0))
+   (shape (circle I12 2.03200 0 0))
+   (shape (circle I13 2.03200 0 0))
+   (shape (circle I14 2.03200 0 0))
+   (shape (circle BOT 2.03200 0 0))
+  )
+  (padstack PS1 (absolute on) (shape (rect TOP -0.46990 -0.49530 0.46990 0.49530)))
+  (padstack PS2 (absolute on)
+   (shape (rect TOP -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I1 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I2 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I3 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I4 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I5 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I6 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I7 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I8 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I9 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I10 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I11 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I12 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I13 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect I14 -1.01600 -1.01600 1.01600 1.01600))
+   (shape (rect BOT -1.01600 -1.01600 1.01600 1.01600))
+  )
+  (padstack PS3 (absolute on) (shape (rect TOP -0.50800 -0.63500 0.50800 0.63500)))
+  (padstack PS4 (absolute on) (shape (rect TOP -0.46990 -0.72390 0.46990 0.72390)))
+  (padstack PS5 (absolute on)
+   (shape (circle TOP 1.77800 0 0))
+   (shape (circle I1 1.77800 0 0))
+   (shape (circle I2 1.77800 0 0))
+   (shape (circle I3 1.77800 0 0))
+   (shape (circle I4 1.77800 0 0))
+   (shape (circle I5 1.77800 0 0))
+   (shape (circle I6 1.77800 0 0))
+   (shape (circle I7 1.77800 0 0))
+   (shape (circle I8 1.77800 0 0))
+   (shape (circle I9 1.77800 0 0))
+   (shape (circle I10 1.77800 0 0))
+   (shape (circle I11 1.77800 0 0))
+   (shape (circle I12 1.77800 0 0))
+   (shape (circle I13 1.77800 0 0))
+   (shape (circle I14 1.77800 0 0))
+   (shape (circle BOT 1.77800 0 0))
+  )
+  (padstack PS6 (absolute on)
+   (shape (circle TOP 2.28600 0 0))
+   (shape (circle I1 2.28600 0 0))
+   (shape (circle I2 2.28600 0 0))
+   (shape (circle I3 2.28600 0 0))
+   (shape (circle I4 2.28600 0 0))
+   (shape (circle I5 2.28600 0 0))
+   (shape (circle I6 2.28600 0 0))
+   (shape (circle I7 2.28600 0 0))
+   (shape (circle I8 2.28600 0 0))
+   (shape (circle I9 2.28600 0 0))
+   (shape (circle I10 2.28600 0 0))
+   (shape (circle I11 2.28600 0 0))
+   (shape (circle I12 2.28600 0 0))
+   (shape (circle I13 2.28600 0 0))
+   (shape (circle I14 2.28600 0 0))
+   (shape (circle BOT 2.28600 0 0))
+  )
+  (padstack PS7 (absolute on)
+   (shape (circle TOP 3.81000 0 0))
+   (shape (circle I1 3.81000 0 0))
+   (shape (circle I2 3.81000 0 0))
+   (shape (circle I3 3.81000 0 0))
+   (shape (circle I4 3.81000 0 0))
+   (shape (circle I5 3.81000 0 0))
+   (shape (circle I6 3.81000 0 0))
+   (shape (circle I7 3.81000 0 0))
+   (shape (circle I8 3.81000 0 0))
+   (shape (circle I9 3.81000 0 0))
+   (shape (circle I10 3.81000 0 0))
+   (shape (circle I11 3.81000 0 0))
+   (shape (circle I12 3.81000 0 0))
+   (shape (circle I13 3.81000 0 0))
+   (shape (circle I14 3.81000 0 0))
+   (shape (circle BOT 3.81000 0 0))
+  )
+  (padstack PS8 (absolute on)
+   (shape (circle TOP 2.03200 0 0))
+   (shape (circle I1 2.03200 0 0))
+   (shape (circle I2 2.03200 0 0))
+   (shape (circle I3 2.03200 0 0))
+   (shape (circle I4 2.03200 0 0))
+   (shape (circle I5 2.03200 0 0))
+   (shape (circle I6 2.03200 0 0))
+   (shape (circle I7 2.03200 0 0))
+   (shape (circle I8 2.03200 0 0))
+   (shape (circle I9 2.03200 0 0))
+   (shape (circle I10 2.03200 0 0))
+   (shape (circle I11 2.03200 0 0))
+   (shape (circle I12 2.03200 0 0))
+   (shape (circle I13 2.03200 0 0))
+   (shape (circle I14 2.03200 0 0))
+   (shape (circle BOT 2.03200 0 0))
+  )
+  (padstack PS9 (absolute on)
+   (shape (rect TOP -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I1 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I2 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I3 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I4 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I5 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I6 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I7 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I8 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I9 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I10 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I11 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I12 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I13 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect I14 -0.63500 -0.63500 0.63500 0.63500))
+   (shape (rect BOT -0.63500 -0.63500 0.63500 0.63500))
+  )
+  (padstack PS10 (absolute on)
+   (shape (circle TOP 1.27000 0 0))
+   (shape (circle I1 1.27000 0 0))
+   (shape (circle I2 1.27000 0 0))
+   (shape (circle I3 1.27000 0 0))
+   (shape (circle I4 1.27000 0 0))
+   (shape (circle I5 1.27000 0 0))
+   (shape (circle I6 1.27000 0 0))
+   (shape (circle I7 1.27000 0 0))
+   (shape (circle I8 1.27000 0 0))
+   (shape (circle I9 1.27000 0 0))
+   (shape (circle I10 1.27000 0 0))
+   (shape (circle I11 1.27000 0 0))
+   (shape (circle I12 1.27000 0 0))
+   (shape (circle I13 1.27000 0 0))
+   (shape (circle I14 1.27000 0 0))
+   (shape (circle BOT 1.27000 0 0))
+  )
+  (padstack PS11 (absolute on) (shape (rect TOP -0.20320 -0.22860 0.20320 0.22860)))
+  (padstack $VIA_POWER (absolute on)
+   (shape (circle TOP 0.76200 0 0))
+   (shape (circle I1 0.76200 0 0))
+   (shape (circle I2 0.76200 0 0))
+   (shape (circle I3 0.76200 0 0))
+   (shape (circle I4 0.76200 0 0))
+   (shape (circle I5 0.76200 0 0))
+   (shape (circle I6 0.76200 0 0))
+   (shape (circle I7 0.76200 0 0))
+   (shape (circle I8 0.76200 0 0))
+   (shape (circle I9 0.76200 0 0))
+   (shape (circle I10 0.76200 0 0))
+   (shape (circle I11 0.76200 0 0))
+   (shape (circle I12 0.76200 0 0))
+   (shape (circle I13 0.76200 0 0))
+   (shape (circle I14 0.76200 0 0))
+   (shape (circle BOT 0.76200 0 0))
+  )
+  (padstack $VIA_SIGNAL (absolute on)
+   (shape (circle TOP 0.76200 0 0))
+   (shape (circle I1 0.76200 0 0))
+   (shape (circle I2 0.76200 0 0))
+   (shape (circle I3 0.76200 0 0))
+   (shape (circle I4 0.76200 0 0))
+   (shape (circle I5 0.76200 0 0))
+   (shape (circle I6 0.76200 0 0))
+   (shape (circle I7 0.76200 0 0))
+   (shape (circle I8 0.76200 0 0))
+   (shape (circle I9 0.76200 0 0))
+   (shape (circle I10 0.76200 0 0))
+   (shape (circle I11 0.76200 0 0))
+   (shape (circle I12 0.76200 0 0))
+   (shape (circle I13 0.76200 0 0))
+   (shape (circle I14 0.76200 0 0))
+   (shape (circle BOT 0.76200 0 0))
+  )
+ )
+ (network
+  (net "#00149"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins R6-0 C5-0 D1-0 R7-0 R7-1 D3-1 RES-0 RES-1 U9-0)
+  )
+  (net "#00223"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins BAT1-0 C3-0 U8-0)
+  )
+  (net "#00229"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins R8-1 D2-0)
+  )
+  (net "1"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U10-3)
+  )
+  (net "10"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U1-4)
+  )
+  (net "11"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U1-5)
+  )
+  (net "12"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U1-6)
+  )
+  (net "13"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U1-8)
+  )
+  (net "14"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U1-9)
+  )
+  (net "15"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U1-10)
+  )
+  (net "16"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U1-11)
+  )
+  (net "17"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U2-3)
+  )
+  (net "18"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U2-4)
+  )
+  (net "19"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U2-5)
+  )
+  (net "2"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U10-4)
+  )
+  (net "20"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U2-6)
+  )
+  (net "21"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U2-8)
+  )
+  (net "22"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U2-9)
+  )
+  (net "23"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U2-10)
+  )
+  (net "24"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U2-11)
+  )
+  (net "25"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U3-3)
+  )
+  (net "26"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U3-4)
+  )
+  (net "27"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U3-5)
+  )
+  (net "28"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U3-6)
+  )
+  (net "29"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U3-8)
+  )
+  (net "3"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U10-5)
+  )
+  (net "30"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U3-9)
+  )
+  (net "31"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U3-10)
+  )
+  (net "32"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U3-11)
+  )
+  (net "33"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U4-3)
+  )
+  (net "34"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U4-4)
+  )
+  (net "35"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U4-5)
+  )
+  (net "36"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U4-6)
+  )
+  (net "37"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U4-8)
+  )
+  (net "38"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U4-9)
+  )
+  (net "39"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U4-10)
+  )
+  (net "4"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U10-6)
+  )
+  (net "40"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U4-11)
+  )
+  (net "41"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U5-3)
+  )
+  (net "42"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U5-4)
+  )
+  (net "43"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U5-5)
+  )
+  (net "44"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U5-6)
+  )
+  (net "45"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U5-8)
+  )
+  (net "46"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U5-9)
+  )
+  (net "47"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U5-10)
+  )
+  (net "48"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U5-11)
+  )
+  (net "49"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U6-3)
+  )
+  (net "5"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U10-8)
+  )
+  (net "50"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U6-4)
+  )
+  (net "51"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U6-5)
+  )
+  (net "52"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U6-6)
+  )
+  (net "53"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U6-8)
+  )
+  (net "54"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U6-9)
+  )
+  (net "55"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U6-10)
+  )
+  (net "56"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U6-11)
+  )
+  (net "57"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U7-3)
+  )
+  (net "58"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U7-4)
+  )
+  (net "59"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U7-5)
+  )
+  (net "6"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U10-9)
+  )
+  (net "60"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U7-6)
+  )
+  (net "61"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U7-8)
+  )
+  (net "62"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U7-9)
+  )
+  (net "63"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U7-10)
+  )
+  (net "64"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U7-11)
+  )
+  (net "7"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U10-10)
+  )
+  (net "8"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U10-11)
+  )
+  (net "9"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U1-3)
+  )
+  (net "A"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-7 U1-0 U2-0 U3-0 U4-0 U5-0 U6-0 U7-0 U10-0)
+  )
+  (net "A0"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins RV1-2 U9-1)
+  )
+  (net "B"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-8 U1-1 U2-1 U3-1 U4-1 U5-1 U6-1 U7-1 U10-1)
+  )
+  (net "B1"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-33 U2-12)
+  )
+  (net "B2"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-34 U1-12)
+  )
+  (net "B3"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-35 U10-12)
+  )
+  (net "C"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-9 U1-2 U2-2 U3-2 U4-2 U5-2 U6-2 U7-2 U10-2)
+  )
+  (net "C3"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-17 U7-12)
+  )
+  (net "C4"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-22 U6-12)
+  )
+  (net "C5"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-23 U5-12)
+  )
+  (net "C6"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-24 U4-12)
+  )
+  (net "C7"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-25 U3-12)
+  )
+  (net "D0"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-18 LCD1-3)
+  )
+  (net "D1"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-19 LCD1-5)
+  )
+  (net "D4"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-26 LCD1-13)
+  )
+  (net "D5"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-27 LCD1-12)
+  )
+  (net "D6"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-28 LCD1-11)
+  )
+  (net "D7"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-29 LCD1-10)
+  )
+  (net "GND"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_POWER)
+   )
+    (pins BAT1-1 C3-1 U8-1 C4-1 C5-1 RES-2 RES-3 R1-1 R2-1 R3-1 R4-1 SELECTION-2 SELECTION-3
+     RV1-0 U9-11 U9-30 C1-0 C2-0 LCD1-0 LCD1-2 LCD1-4 LCD1-6 LCD1-7 LCD1-8 LCD1-9 U1-7
+    U2-7 U3-7 U4-7 U5-7 U6-7 U7-7 U10-7)
+  )
+  (net "OSC1"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-12 C1-1 X2-0)
+  )
+  (net "OSC2"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-13 C2-1 X2-1)
+  )
+  (net "R1"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins R1-0 OPCL-0 OPCL-1 U9-39)
+  )
+  (net "R2"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins R2-0 LATCH-0 LATCH-1 U9-38)
+  )
+  (net "R3"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins R3-0 UNLATCH-0 UNLATCH-1 U9-37)
+  )
+  (net "R4"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins R4-0 MEMO-0 MEMO-1 U9-36)
+  )
+  (net "R5"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins R5-0 SELECTION-0 SELECTION-1 U9-32)
+  )
+  (net "RA1"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-2 U10-13)
+  )
+  (net "RA2"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-3 U1-13)
+  )
+  (net "RA3"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-4 U2-13)
+  )
+  (net "RA5"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-6 U4-13)
+  )
+  (net "RC0"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-14 U5-13)
+  )
+  (net "RC1"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-15 U1-14 U2-14 U3-14 U4-14 U5-14 U6-14 U7-14 U10-14)
+  )
+  (net "RC2"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-16 U3-13)
+  )
+  (net "RD2"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-20 U6-13)
+  )
+  (net "RD3"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_SIGNAL)
+   )
+   (pins U9-21 U7-13)
+  )
+  (net "VCC/VDD"
+   (circuit
+    (use_layer TOP)
+    (use_via $VIA_POWER)
+   )
+    (pins U8-2 C4-0 R6-1 R8-0 D1-1 R5-1 OPCL-2 OPCL-3 LATCH-2 LATCH-3 MEMO-2 MEMO-3 UNLATCH-2
+     UNLATCH-3 RV1-1 U9-10 U9-31 LCD1-1 U1-15 U2-15 U3-15 U4-15 U5-15 U6-15 U7-15 U10-15
+   )
+  )
+  (class POWER
+   "GND"
+   "VCC/VDD"
+   (rule
+    (width 0.25400)
+    (clearance 0.38100)
+    (clearance 0.25400 (type wire_via))
+    (clearance 0.25400 (type wire_smd))
+    (clearance 0.25400 (type wire_pin))
+    (clearance 0.25400 (type wire_wire))
+    (clearance 0.25400 (type via_pin))
+    (clearance 0.25400 (type via_via))
+    (clearance 0.25400 (type via_smd))
+   )
+  )
+  (class SIGNAL
+   "#00149"
+   "#00223"
+   "#00229"
+   "1"
+   "10"
+   "11"
+   "12"
+   "13"
+   "14"
+   "15"
+   "16"
+   "17"
+   "18"
+   "19"
+   "2"
+   "20"
+   "21"
+   "22"
+   "23"
+   "24"
+   "25"
+   "26"
+   "27"
+   "28"
+   "29"
+   "3"
+   "30"
+   "31"
+   "32"
+   "33"
+   "34"
+   "35"
+   "36"
+   "37"
+   "38"
+   "39"
+   "4"
+   "40"
+   "41"
+   "42"
+   "43"
+   "44"
+   "45"
+   "46"
+   "47"
+   "48"
+   "49"
+   "5"
+   "50"
+   "51"
+   "52"
+   "53"
+   "54"
+   "55"
+   "56"
+   "57"
+   "58"
+   "59"
+   "6"
+   "60"
+   "61"
+   "62"
+   "63"
+   "64"
+   "7"
+   "8"
+   "9"
+   "A"
+   "A0"
+   "B"
+   "B1"
+   "B2"
+   "B3"
+   "C"
+   "C3"
+   "C4"
+   "C5"
+   "C6"
+   "C7"
+   "D0"
+   "D1"
+   "D4"
+   "D5"
+   "D6"
+   "D7"
+   "OSC1"
+   "OSC2"
+   "R1"
+   "R2"
+   "R3"
+   "R4"
+   "R5"
+   "RA1"
+   "RA2"
+   "RA3"
+   "RA5"
+   "RC0"
+   "RC1"
+   "RC2"
+   "RD2"
+   "RD3"
+   "{NC}"
+   "{VOID}"
+   (rule
+    (width 0.25400)
+    (clearance 0.38100)
+    (clearance 0.25400 (type wire_via))
+    (clearance 0.25400 (type wire_smd))
+    (clearance 0.25400 (type wire_pin))
+    (clearance 0.25400 (type wire_wire))
+    (clearance 0.25400 (type via_pin))
+    (clearance 0.25400 (type via_via))
+    (clearance 0.25400 (type via_smd))
+   )
+  )
+ )
+ (wiring
+   (wire (path TOP 0.25400 -81.00000 41.00000 -86.00000 36.00000 -86.00000 31.54000)
+   (net "#00149"))
+  (wire (path TOP 0.25400 -88.00000 48.99999 -88.00000 49.00000) (net "#00149"))
+   (wire (path TOP 0.25400 -88.00000 48.99999 -88.00000 46.00000 -86.13360 46.00000)
+   (net "#00149"))
+   (wire (path TOP 0.25400 -85.00000 49.00000 -86.99499 49.00000 -86.99500 48.99999 -88.00000 48.99999
+  ) (net "#00149"))
+   (wire (path TOP 0.25400 -86.13360 46.00000 -86.13360 45.99999 -85.09001 45.99999 -85.09000 46.00000
+   -84.00000 46.00000) (net "#00149"))
+   (wire (path TOP 0.25400 -84.00000 46.00000 -82.71000 46.00000 -82.55000 45.84000 -81.00000 45.84000
+  ) (net "#00149"))
+  (wire (path TOP 0.25400 -81.00000 45.84000 -81.00000 41.00000) (net "#00149"))
+   (wire (path TOP 0.25400 -94.00000 58.00000 -90.40500 61.59500 -78.74000 61.59500 -78.10500 60.96000
+    -78.10500 26.67000 -78.74000 26.03500 -95.25000 26.03500 -96.00000 26.78500 -96.00000 45.46000
+  ) (net "#00223"))
+   (wire (path TOP 0.25400 -94.00000 58.00000 -96.00000 56.00000 -96.00000 53.00000)
+   (net "#00223"))
+  (wire (path TOP 0.25400 -85.00000 56.00000 -85.00000 59.00000) (net "#00229"))
+   (wire (path TOP 0.25400 -89.60000 49.00000 -89.60000 40.00500 -91.08000 38.52500 -91.08000 31.54000
+  ) (net "GND"))
+   (wire (path TOP 0.25400 -91.46000 58.00000 -89.13500 60.32500 -80.01000 60.32500 -79.37500 59.69000
+    -79.37500 50.80000 -80.01000 50.16500 -89.60000 50.16500 -89.60000 49.00000) (net "GND")
+  )
+   (wire (path TOP 0.25400 -91.46000 58.00000 -91.46000 53.97500 -92.43500 53.00000 -94.40000 53.00000
+  ) (net "GND"))
+   (wire (path TOP 0.25400 -93.00000 49.40000 -93.00000 48.00000 -96.00000 48.00000)
+   (net "GND"))
+   (wire (path TOP 0.25400 -89.60000 49.00000 -91.67500 49.00000 -92.07500 49.40000 -93.00000 49.40000
+  ) (net "GND"))
+   (wire (path TOP 0.25400 -85.00000 54.00000 -83.00000 54.00000 -81.00000 56.00000)
+   (net "VCC/VDD"))
+   (wire (path TOP 0.25400 -96.00000 50.54000 -94.44000 50.54000 -93.98000 51.00000 -93.00000 51.00000
+  ) (net "VCC/VDD"))
+   (wire (path TOP 0.25400 -93.00000 51.00000 -92.07500 51.00000 -91.94140 51.13360 -85.00000 51.13360
+  ) (net "VCC/VDD"))
+  (wire (path TOP 0.25400 -85.00000 51.13360 -85.00000 54.00000) (net "VCC/VDD"))
+  (wire (path BOT 0.25400 -86.00000 31.54000 -86.00000 29.00000) (net "#00149"))
+  (wire (path BOT 0.25400 -91.08000 31.54000 -91.08000 29.00000) (net "GND"))
+ )
+)

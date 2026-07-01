@@ -1,0 +1,17 @@
+// SourceBoost Linker Function Resource Usage Dump
+
+#GLOBAL:"global",line = 0,ram = 37.0,rom = 0;
+__div_16_16(unsigned short,unsigned short):"E:\Prg\compiler.trunk\picantc\libc\div.c",line = 116,ram = 9.0,rom = 54;
+Wdt_Delay_Ms(unsigned char):"D:\Program Files (x86)\Flowcode\v5\CAL\PIC\PIC_CAL_Delay.c",line = 118,ram = 2.0,rom = 22;
+FCM_INT_CONSUMO(void):"d:\users\antonio\Desktop\proj\teste INT3.c",line = 621,ram = 0.0,rom = 18;
+FCD_LCDDisplay0_RawSend(unsigned char,unsigned char):"d:\users\antonio\Desktop\proj\teste INT3.c",line = 293,ram = 3.0,rom = 142;
+FCD_LCDDisplay0_Start(void):"d:\users\antonio\Desktop\proj\teste INT3.c",line = 343,ram = 0.0,rom = 178;
+FCD_LCDDisplay0_Clear(void):"d:\users\antonio\Desktop\proj\teste INT3.c",line = 376,ram = 0.0,rom = 38;
+FCD_LCDDisplay0_Cursor(unsigned char,unsigned char):"d:\users\antonio\Desktop\proj\teste INT3.c",line = 406,ram = 2.0,rom = 36;
+FCD_LCDDisplay0_PrintNumber(signed short):"d:\users\antonio\Desktop\proj\teste INT3.c",line = 444,ram = 7.0,rom = 476;
+main(void):"d:\users\antonio\Desktop\proj\teste INT3.c",line = 643,ram = 1.0,rom = 54;
+interrupt(void):"d:\users\antonio\Desktop\proj\teste INT3.c",line = 687,ram = 0.0,rom = 48;
+delay_10us(unsigned char):"NoSourceFile",line = 0,ram = 0.0,rom = 24;
+delay_ms(unsigned char):"NoSourceFile",line = 0,ram = 0.0,rom = 72;
+_startup(void):"NoSourceFile",line = 0,ram = 0.0,rom = 78;
+#HEAP_BLOCK: 0, 54, 1482;

@@ -1,0 +1,211 @@
+                         Instructions for ElecSymbols v1.0
+                              Electrical Symbols v1.0
+                      (c) copyright 1993 by J. Marsden DeLapp
+                                All rights reserved
+                            Compuserve ID#  71234,3523
+
+License Agreement
+
+ElecSymbols is being distributed as shareware. You may use ElecSymbols
+for an evaluation period before paying for it provided you comply with
+the following.  You agree to not use ElecSymbols to produce any work for
+which you receive any payment until after you have registered
+ElecSymbols.  And, you agree to pay for registration of ElecSymbols if
+you continue to use it after a reasonable evaluation period, not to
+exceed 30 days.  Registration will allow you to use one copy of
+ElecSymbols on one computer beyond the evaluation period. Registered
+users will receive a registration number.
+
+You may make copies of ElecSymbols to give to others so that they can
+try ElecSymbols provided all the following conditions are met. You may
+only make copies of the original unmodified ".ZIP" file to provide to
+others. The ".ZIP" file shall contain all of original files with
+absolutely no modifications. ElecSymbols shall not be combined or
+included with any other product without first obtaining a license from
+J. Marsden DeLapp. No charge or fee shall be made for copies of
+ElecSymbols without first obtaining a license from J. Marsden DeLapp.
+Bulletin board system operators may make ElecSymbols available for
+downloading provided that no special fee for downloading ElecSymbols is
+charged. Ordinary connect time and BBS access fees are acceptable.
+
+Disclaimer/Agreement
+Users of ElecSymbols must accept this disclaimer of warranty. 
+ElecSymbols is provided "as is", with no warranties, express or implied. 
+The author shall not be held liable for any damages resulting from the
+use of ElecSymbols including, without limitation, loss of business
+profits, interruption of business, loss of information, damage to
+equipment, or any other incidental or consequential damages.
+
+
+1.    Installing symbols.
+
+Create a directory to store all your symbols in and then copy all the
+*.dwg files to that directory.
+
+Add ";drive:\directory\SYMBOLS" to the "SET ACAD=" command in your
+AutoCAD batch file.  Using the "SET ACAD=c:\ACAD\SYMBOLS" command in a
+batch file is recommended so that you do not have to type the path name
+when inserting symbols.  An example batch file is a follows:
+
+rem AutoCad batch file: ACAD386.bat 
+rem DOS environment was increased to make room for all this stuff 
+SET ACAD=c:\acad\support;c:\acad\source;C:\ACAD\SYMBOLS
+SET ACADCFG=C:\ACAD
+c:\acad\ACAD %1 %2
+set acad=
+set acadcfg=
+
+The SET ACAD=... works like a path statement for AutoCAD.  See your
+AutoCAD manuals for details.  The SET ACAD=<blank> at the end of the
+batch file clears the dos environment space for other programs to use
+after running AutoCAD.
+
+If your get an "out of environment space" error you can increase the
+environment space by adding the following lines to your config.sys:
+
+rem /E:512 increases the environment from default 256 to 512 bytes
+SHELL=C:\DOS\COMMAND.COM C:\DOS\  /p  /E:512
+
+See your DOS manual for details.
+
+You will need to plot the symbol directory drawing (SYMB_DIR.DWG) to
+have a reference to select the symbols from. The drawing is 36" x 24" at
+full scale. Take a look at the drawing and note the orientation before
+plotting. 
+
+All of the symbol groups in the directory drawing are sized to fit an 8-
+1/2 x 11" sheet at 1 to 1 scale.  You can cut the 36 " x 24" plot into
+eight letter size pages or make printer plots of each of the symbol
+groups. 
+
+You should also make a plot of the symbol legend sheet so that you can
+see the intended use of the symbols.
+
+
+2.    Inserting Symbols.
+ 
+To insert a symbol type "insert". When prompted for the block name,
+enter the name of the symbol.  Select the insertion point, rotation and
+enter the scaling factor.
+
+
+3.    Layer, Linetype and color.
+
+All of the symbols were created on layer 0 with a color BYLAYER and a
+linetype of BYLAYER.  This means that the symbol will inherit the color
+and linetype of the current layer when inserted.
+
+4.    Scaling.
+
+All of the symbols were created at a one unit size.  This means that you
+will need to scale the symbols to the appropriate size when inserting
+them.  The scale factor to use is the inverse of the drawing scale.  The
+following table shows some common scaling factors.
+
+Scale             Scaling factor
+1"=50'                 600
+1"=40'                 480
+1"=30'                 360
+1"=20'                 240
+1"=10'                 120
+1/16" = 1'-0"          192
+1/8" = 1'-0"           96
+1/4" = 1'-0"           48
+1/2" = 1'-0"           24
+1" = 1'-0"             12
+1" = 1"                1
+
+
+
+5.    Tips and Tricks.
+
+To avoid having to scale the symbols each time you insert them, you can
+create a nested block as follows:
+Change the current layer to layer 0.
+Insert the block that you want using the appropriate scaling factor for
+the drawing.  
+Now simply block that block and give it a new name.
+
+Example:
+Change current layer to 0.
+Insert ER001 using a scale factor of 48 since you are working in a
+1/4"=1'-0" scale drawing.
+Type "block" and select the receptacle that you just inserted.
+Give this new block a name of "recep".
+Now when you need a receptacle, insert a "recep" instead of an "ER001".
+
+
+6.    Support.
+
+Support for ElecSymbols may be available for a limited time via
+Compuserve or Delphi. Send questions to:
+
+71234,3523  Compuserve
+JMDELAPP    Delphi
+
+Please allow several days for a response.
+
+
+7.    History of Electrical Symbols.
+
+These electrical symbols were created as part of a bigger plan to create
+an entire electrical plan drawing package for AutoCad.  These symbols
+were originally intended to be inserted by selecting them from a pull
+down menu or picking them from a tablet menu.  This is one reason why
+the symbols are named with numbers instead of names like "recep",
+"2x4fixt", etc.  Hopefully enough registrations will be received to
+prompt the continued development of this electrical drawing package.
+8.    Registration and Feedback Form For ElecSymbols v1.0.
+
+Mail to:
+J. Marsden DeLapp
+1121 Monroe SE
+Albuquerque NM 87108
+
+
+Name:         ______________________________________________________
+
+Company Name: ______________________________________________________
+
+Address:      ______________________________________________________
+
+              ______________________________________________________
+
+City, State, Zip: __________________________________________________
+
+Phone:        ______________________________________________________
+
+
+First copy of ElecSymbols v1.0           1  @ $25.00 ea   $____25.00
+Additional copies of ElecSymbols v1.0   ____@ $10.00 ea   $_________
+New Mexico State Tax                           5.8125%    $_________ *
+* (residents of the state of New Mexico only)
+
+
+Please provide us some feedback to help focus future efforts:
+
+ElecSymbols instructions were adequate.
+[ ] strongly agree   [ ] agree   [ ] disagree   [ ] strongly disagree
+
+ElecSymbols v1.0 pricing and registration requirements are reasonable
+and fair.
+[ ] strongly agree   [ ] agree   [ ] disagree   [ ] strongly disagree
+
+Please indicate what software you are interested in purchasing in the
+future:
+[ ] Apartment building feeder demand load calculation.
+[ ] Panel schedule with output to AutoCAD.
+[ ] Load flow with voltage drop and short circuit calculations.
+[ ] Load flow to handle unbalanced three phase and single phase systems.
+[ ] "Detail" drawings. Type _________________________________________
+[ ] More symbols. Type ______________________________________________
+[ ] AutoLisp routines. Type _________________________________________
+[ ] _________________________________________________________________
+[ ] _________________________________________________________________
+
+Additional Comments:
+_____________________________________________________________________
+_____________________________________________________________________
+_____________________________________________________________________
+_____________________________________________________________________
+

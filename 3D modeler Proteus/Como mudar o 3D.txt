@@ -1,0 +1,22 @@
+http://www.sonelec-musique.com/logiciels_proteus_lib_en.html
+
+Use in Ares
+Before starting : remember that Proteus is sold under 3 levels, Level 1 (starting level) to Level 3 (top level). The 3D visualisation of the PCB is only possible in the Levels 2 and 3. Level 1 don't allow 3D vue.
+
+Copy files in the good place
+3DS files have to be placed in the "Library" directory of Proteus, for exemple :
+C:\Program Files\Labcenter Electronics\Proteus 7 Professional\LIBRARY
+
+How to specify an external 3D model file
+By default, Ares use its internal 3D engine to do basic objects, or sometime use external VML files. To use an external 3D component, you must specify that component type is contained in an external file. This can be done in the 3D visualization window of Ares by attributing MODEL value to the TYPE parameter. For exemple, to use external TO18.3ds component for a 2N2222 transistor, you have to place the component on the PCB, right clic on the 2D footprint, and in the contextual menu, choose the 3D Visualization command. In the 3D Visualization window that come, write the following text.
+TYPE=MODEL
+ File=TO18.3ds
+ NAME=Merged
+ ANGLE=-90
+ SCALE=0.25
+ X=0
+ Y=0
+
+Notes 
+ - NAME parameter must have MERGED value if the 3DS file is made with RealWorld Icon Editor software, that is the case for my components. If you use another 3D software as Blender or, you must specify the name corresponding to the bloc (group) that include all 3D primitives. Don't forget Ares wait for a unique object in the 3DS file.
+ - ANGLE, SCALE, X et Y parameters have to be adjusted until 3D component is correctly placed on the 2D footprint, with good dimensions and good orientation.

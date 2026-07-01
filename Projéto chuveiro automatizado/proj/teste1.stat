@@ -1,0 +1,15 @@
+// SourceBoost Linker Function Resource Usage Dump
+
+#GLOBAL:"global",line = 0,ram = 35.0,rom = 0;
+Wdt_Delay_Ms(unsigned char):"D:\Program Files (x86)\Flowcode\v5\CAL\PIC\PIC_CAL_Delay.c",line = 118,ram = 2.0,rom = 11;
+FCD_LCDDisplay0_RawSend(unsigned char,unsigned char):"d:\users\antonio\Desktop\Proj\teste1.c",line = 211,ram = 3.0,rom = 65;
+FCD_LCDDisplay0_Start(void):"d:\users\antonio\Desktop\Proj\teste1.c",line = 261,ram = 0.0,rom = 85;
+FCD_LCDDisplay0_Clear(void):"d:\users\antonio\Desktop\Proj\teste1.c",line = 294,ram = 0.0,rom = 17;
+FCD_LCDDisplay0_PrintString(unsigned char*,unsigned char):"d:\users\antonio\Desktop\Proj\teste1.c",line = 420,ram = 4.0,rom = 28;
+main(void):"d:\users\antonio\Desktop\Proj\teste1.c",line = 539,ram = 9.0,rom = 33;
+interrupt(void):"d:\users\antonio\Desktop\Proj\teste1.c",line = 567,ram = 0.0,rom = 11;
+delay_10us(unsigned char):"NoSourceFile",line = 0,ram = 0.0,rom = 12;
+delay_ms(unsigned char):"NoSourceFile",line = 0,ram = 0.0,rom = 36;
+_startup(void):"NoSourceFile",line = 0,ram = 0.0,rom = 40;
+#HEAP_BLOCK: 0, 160, 95;
+#HEAP_BLOCK: 1, 83, 44;

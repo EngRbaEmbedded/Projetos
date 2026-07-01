@@ -1,0 +1,562 @@
+WARNING (------): DXF version not recognised or not release 12-15.
+ASCII DXF release 15 is recommended
+XRECORD: name="ACAD_CIP_PREVIOUS_PRODUCT_INFO", handle="1A5", group="280", value="     1"
+WARNING (003282): XRECORD object group 300 unknown/not supported - ignored.
+WARNING (003284): XRECORD object group 300 unknown/not supported - ignored.
+WARNING (003286): XRECORD object group 300 unknown/not supported - ignored.
+XRECORD: name="ACDB_RECOMPOSE_DATA", handle="28B", group="280", value="     1"
+WARNING (003796): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (010348): XRECORD object group 1 unknown/not supported - ignored.
+WARNING (010350): XRECORD object group 2 unknown/not supported - ignored.
+WARNING (010352): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (010354): XRECORD object group 91 unknown/not supported - ignored.
+WARNING (010396): XRECORD object group 1 unknown/not supported - ignored.
+WARNING (010398): XRECORD object group 2 unknown/not supported - ignored.
+WARNING (010400): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (010402): XRECORD object group 91 unknown/not supported - ignored.
+WARNING (010448): XRECORD object group 1 unknown/not supported - ignored.
+WARNING (010452): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (010584): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (010586): XRECORD object group 1 unknown/not supported - ignored.
+WARNING (010588): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010590): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010592): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010594): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010596): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010598): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010600): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010602): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010604): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010606): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010608): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010610): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010612): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010614): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010616): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010618): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010620): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010622): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010624): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010626): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010628): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010630): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010632): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010634): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010636): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010638): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010640): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010642): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010644): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010646): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010648): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010650): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010652): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010654): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010656): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010658): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010660): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010662): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010664): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010666): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010668): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010670): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010672): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010674): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010676): XRECORD object group 310 unknown/not supported - ignored.
+WARNING (010714): XRECORD object group 270 unknown/not supported - ignored.
+WARNING (010716): XRECORD object group 271 unknown/not supported - ignored.
+WARNING (010846): XRECORD object group 270 unknown/not supported - ignored.
+WARNING (010848): XRECORD object group 271 unknown/not supported - ignored.
+WARNING (010888): XRECORD object group 1 unknown/not supported - ignored.
+WARNING (010892): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (011558): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (011566): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (011574): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (011582): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (011590): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (011598): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (011606): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (011614): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (011622): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (011630): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (011638): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (011646): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (011654): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (011662): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (011666): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (011674): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (011682): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (011690): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (011694): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (011702): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (011710): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (011718): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (011726): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (011734): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (011742): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (011750): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (011754): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (011762): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (011770): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (011778): XRECORD object group 1 unknown/not supported - ignored.
+WARNING (011786): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (011794): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (011802): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (012094): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (012102): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (012110): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (012118): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (012126): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (012134): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (012142): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (012150): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (012158): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (012166): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012174): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (012182): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (012190): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012198): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012202): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012210): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012218): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012226): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012230): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012238): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (012246): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012254): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012262): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012270): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (012278): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012286): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012290): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012298): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (012306): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012314): XRECORD object group 1 unknown/not supported - ignored.
+WARNING (012322): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (012330): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (012338): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (012630): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (012638): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (012646): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (012654): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (012662): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (012670): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (012678): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (012686): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (012694): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (012702): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012710): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (012718): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (012726): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012734): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012738): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012746): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012754): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012762): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012766): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012774): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (012782): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012790): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012798): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012806): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (012814): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012822): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012826): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012834): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (012842): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (012850): XRECORD object group 1 unknown/not supported - ignored.
+WARNING (012858): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (012866): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (012874): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (013166): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (013174): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (013182): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (013190): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (013198): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (013206): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (013214): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (013222): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (013230): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (013238): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013246): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (013254): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (013262): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013270): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013274): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013282): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013290): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013298): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013302): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013310): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (013318): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013326): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013334): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013342): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (013350): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013358): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013362): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013370): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (013378): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013386): XRECORD object group 1 unknown/not supported - ignored.
+WARNING (013394): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (013402): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (013410): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (013702): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (013710): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (013718): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (013726): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (013734): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (013742): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (013750): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (013758): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (013766): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (013774): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013782): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (013790): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (013798): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013806): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013810): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013818): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013826): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013834): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013838): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013846): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (013854): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013862): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013870): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013878): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (013886): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013894): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013898): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013906): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (013914): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (013922): XRECORD object group 1 unknown/not supported - ignored.
+WARNING (013930): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (013938): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (013946): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (014238): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (014246): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (014254): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (014262): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (014270): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (014278): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (014286): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (014294): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (014302): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (014310): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014318): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (014326): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (014334): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014342): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014346): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014354): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014362): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014370): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014374): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014382): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (014390): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014398): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014406): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014414): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (014422): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014430): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014434): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014442): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (014450): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014458): XRECORD object group 1 unknown/not supported - ignored.
+WARNING (014466): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (014474): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (014482): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (014774): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (014782): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (014790): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (014798): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (014806): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (014814): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (014822): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (014830): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (014838): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (014846): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014854): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (014862): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (014870): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014878): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014882): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014890): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014898): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014906): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014910): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014918): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (014926): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014934): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014942): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014950): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (014958): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014966): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014970): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014978): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (014986): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (014994): XRECORD object group 1 unknown/not supported - ignored.
+WARNING (015002): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (015010): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (015018): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (015310): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (015318): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (015326): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (015334): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (015342): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (015350): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (015358): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (015366): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (015374): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (015382): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (015390): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (015398): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (015406): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (015414): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (015418): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (015426): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (015434): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (015442): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (015446): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (015454): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (015462): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (015470): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (015478): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (015486): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (015494): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (015502): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (015506): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (015514): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (015522): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (015530): XRECORD object group 1 unknown/not supported - ignored.
+WARNING (015538): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (015546): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (015554): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (015846): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (015854): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (015862): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (015870): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (015878): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (015886): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (015894): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (015902): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (015910): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (015918): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (015926): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (015934): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (015942): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (015950): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (015954): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (015962): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (015970): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (015978): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (015982): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (015990): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (015998): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (016006): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (016014): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (016022): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (016030): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (016038): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (016042): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (016050): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (016058): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (016066): XRECORD object group 1 unknown/not supported - ignored.
+WARNING (016074): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (016082): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (016090): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (016382): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (016390): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (016398): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (016406): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (016414): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (016422): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (016430): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (016438): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (016446): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (016454): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (016462): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (016470): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (016478): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (016486): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (016490): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (016498): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (016506): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (016514): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (016518): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (016526): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (016534): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (016542): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (016550): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (016558): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (016566): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (016574): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (016578): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (016586): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (016594): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (016602): XRECORD object group 1 unknown/not supported - ignored.
+WARNING (016610): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (016618): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (016626): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (016918): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (016926): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (016934): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (016942): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (016950): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (016958): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (016966): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (016974): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (016982): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (016990): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (016998): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (017006): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (017014): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017022): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017026): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017034): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017042): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017050): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017054): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017062): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (017070): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017078): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017086): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017094): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (017102): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017110): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017114): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017122): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (017130): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017138): XRECORD object group 1 unknown/not supported - ignored.
+WARNING (017146): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (017154): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (017162): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (017454): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (017462): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (017470): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (017478): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (017486): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (017494): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (017502): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (017510): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (017518): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (017526): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017534): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (017542): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (017550): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017558): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017562): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017570): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017578): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017586): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017590): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017598): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (017606): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017614): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017622): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017630): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (017638): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017646): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017650): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017658): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (017666): XRECORD object group 90 unknown/not supported - ignored.
+WARNING (017674): XRECORD object group 1 unknown/not supported - ignored.
+WARNING (017682): XRECORD object group 280 unknown/not supported - ignored.
+WARNING (017690): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (017698): XRECORD object group 140 unknown/not supported - ignored.
+WARNING (002160): BLOCK object group 3 unknown/not supported - ignored.
+WARNING (002162): BLOCK object group 1 unknown/not supported - ignored.
+SYMBOL: layer="0", name="*Model_Space", org=(0,0), 0 entities.
+WARNING (002184): BLOCK object group 67 unknown/not supported - ignored.
+WARNING (002200): BLOCK object group 3 unknown/not supported - ignored.
+WARNING (002202): BLOCK object group 1 unknown/not supported - ignored.
+SYMBOL: layer="0", name="*Paper_Space", org=(0,0), 0 entities.
+WARNING (002212): BLOCKS section group 67 unknown/not supported - ignored.
+WARNING (002226): BLOCK object group 67 unknown/not supported - ignored.
+WARNING (002242): BLOCK object group 3 unknown/not supported - ignored.
+WARNING (002244): BLOCK object group 1 unknown/not supported - ignored.
+SYMBOL: layer="0", name="*Paper_Space0", org=(0,0), 0 entities.
+WARNING (002254): BLOCKS section group 67 unknown/not supported - ignored.
+WARNING (002282): BLOCK object group 3 unknown/not supported - ignored.
+WARNING (002284): BLOCK object group 1 unknown/not supported - ignored.
+LINE entity, line 2286
+WARNING (002298): LINE/3DLINE entity group 440 unknown/not supported - ignored.
+WARNING (002300): LINE/3DLINE entity group 370 unknown/not supported - ignored.
+LINE: layer="0", p1=(55007,15756), p2=(55007,2492)
+LINE entity, line 2316
+WARNING (002328): LINE/3DLINE entity group 440 unknown/not supported - ignored.
+WARNING (002330): LINE/3DLINE entity group 370 unknown/not supported - ignored.
+LINE: layer="0", p1=(258207,15756), p2=(258207,2492)
+LINE entity, line 2346
+WARNING (002358): LINE/3DLINE entity group 440 unknown/not supported - ignored.
+WARNING (002360): LINE/3DLINE entity group 370 unknown/not supported - ignored.
+LINE: layer="0", p1=(55465,2949), p2=(155253,2949)
+LINE entity, line 2376
+WARNING (002388): LINE/3DLINE entity group 440 unknown/not supported - ignored.
+WARNING (002390): LINE/3DLINE entity group 370 unknown/not supported - ignored.
+LINE: layer="0", p1=(257750,2949), p2=(157962,2949)
+SOLID entity, line 2406
+WARNING (002418): SOLID/TRACE/3DFACE entity group 440 unknown/not supported - ignored.
+T.SOLID: layer="0", p1=(55465,3026), p2=(55465,2873), p3=(55007,2949)
+SOLID entity, line 2446
+WARNING (002458): SOLID/TRACE/3DFACE entity group 440 unknown/not supported - ignored.
+T.SOLID: layer="0", p1=(257750,3026), p2=(257750,2873), p3=(258207,2949)
+MTEXT entity, line 2486
+WARNING (002486): Entity expected, found 'MTEXT' - ignored.
+POINT entity, line 2524
+WARNING (002524): Entity expected, found 'POINT' - ignored.
+POINT entity, line 2546
+WARNING (002546): Entity expected, found 'POINT' - ignored.
+POINT entity, line 2568
+WARNING (002568): Entity expected, found 'POINT' - ignored.
+SYMBOL: layer="0", name="*D2", org=(0,0), 6 entities.
+WARNING (002624): BLOCK object group 3 unknown/not supported - ignored.
+WARNING (002626): BLOCK object group 1 unknown/not supported - ignored.
+LINE entity, line 2628
+WARNING (002640): LINE/3DLINE entity group 440 unknown/not supported - ignored.
+WARNING (002642): LINE/3DLINE entity group 370 unknown/not supported - ignored.
+LINE: layer="0", p1=(50673,18842), p2=(50673,6888)
+LINE entity, line 2658
+WARNING (002670): LINE/3DLINE entity group 440 unknown/not supported - ignored.
+WARNING (002672): LINE/3DLINE entity group 370 unknown/not supported - ignored.
+LINE: layer="0", p1=(253873,18842), p2=(253873,6888)
+LINE entity, line 2688
+WARNING (002700): LINE/3DLINE entity group 440 unknown/not supported - ignored.
+WARNING (002702): LINE/3DLINE entity group 370 unknown/not supported - ignored.
+LINE: layer="0", p1=(51130,7345), p2=(150918,7345)
+LINE entity, line 2718
+WARNING (002730): LINE/3DLINE entity group 440 unknown/not supported - ignored.
+WARNING (002732): LINE/3DLINE entity group 370 unknown/not supported - ignored.
+LINE: layer="0", p1=(253416,7345), p2=(153628,7345)
+SOLID entity, line 2748
+WARNING (002760): SOLID/TRACE/3DFACE entity group 440 unknown/not supported - ignored.
+T.SOLID: layer="0", p1=(51130,7421), p2=(51130,7269), p3=(50673,7345)
+SOLID entity, line 2788
+WARNING (002800): SOLID/TRACE/3DFACE entity group 440 unknown/not supported - ignored.
+T.SOLID: layer="0", p1=(253416,7421), p2=(253416,7269), p3=(253873,7345)
+MTEXT entity, line 2828
+WARNING (002828): Entity expected, found 'MTEXT' - ignored.
+POINT entity, line 2866
+WARNING (002866): Entity expected, found 'POINT' - ignored.
+POINT entity, line 2888
+WARNING (002888): Entity expected, found 'POINT' - ignored.
+POINT entity, line 2910
+WARNING (002910): Entity expected, found 'POINT' - ignored.
+SYMBOL: layer="0", name="*D3", org=(0,0), 6 entities.
+LINE entity, line 2950
+LINE: layer="0", p1=(50673,19001), p2=(253873,19001)
+LINE entity, line 2974
+LINE: layer="0", p1=(253873,19001), p2=(253873,110441)
+LINE entity, line 2998
+LINE: layer="0", p1=(253873,110441), p2=(50673,110441)
+LINE entity, line 3022
+LINE: layer="0", p1=(50673,110441), p2=(50673,19001)
+LINE entity, line 3046
+LINE: layer="0", p1=(50673,110441), p2=(70993,110441)
+LINE entity, line 3070
+LINE: layer="0", p1=(70993,110441), p2=(70993,96738)
+LINE entity, line 3094
+LINE: layer="0", p1=(152273,19001), p2=(152273,110441)
+LINE entity, line 3118
+LINE: layer="0", p1=(50673,64721), p2=(253873,64721)
